@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "ecfe5f407f36923a5514b7d74d5b9e68a7d0b8b5cdd7c6ada51f3d7391af1808",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=54813",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=54813",
+  "url": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W45",
+  "current_revision": "e468920cbffda754417893223222b7ea6d89c8b990295e4b173d419e084032a5",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "f4b0a330a5f3f66e87eda5ca477d8aa00e34612772a4c101b09ef0f0d9298f47",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55002",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55002",
+  "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "fdf40314d569b456118dc42ed0be44d04e6b2dfb79c684477f6f10c0ae7e8666",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

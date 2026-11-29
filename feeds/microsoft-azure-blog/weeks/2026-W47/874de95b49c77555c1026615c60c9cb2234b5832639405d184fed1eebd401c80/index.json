@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "874de95b49c77555c1026615c60c9cb2234b5832639405d184fed1eebd401c80",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55004",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55004",
+  "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "299c6958988afaed9a17e4dbd232984895506779f3813546665f810576b4715e",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

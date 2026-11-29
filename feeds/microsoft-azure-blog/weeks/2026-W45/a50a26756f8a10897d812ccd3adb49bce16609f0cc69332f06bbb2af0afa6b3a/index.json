@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "a50a26756f8a10897d812ccd3adb49bce16609f0cc69332f06bbb2af0afa6b3a",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=54784",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=54784",
+  "url": "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W45",
+  "current_revision": "fb78d9cb4dc990486b2e2eb135a52f081f1259088394e2b176475c84c820bc32",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}
