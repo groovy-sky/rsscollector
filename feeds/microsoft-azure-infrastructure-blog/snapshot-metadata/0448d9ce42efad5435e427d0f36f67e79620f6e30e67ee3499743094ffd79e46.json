@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-azure-infrastructure-blog",
+  "hash": "0448d9ce42efad5435e427d0f36f67e79620f6e30e67ee3499743094ffd79e46",
+  "bytes": 136660,
+  "requested_url": "https://aka.ms/MTC/RSS-Board-Footer?board.id=AzureInfrastructureBlog",
+  "effective_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureInfrastructureBlog",
+  "status": 200,
+  "content_type": "text/xml;charset=UTF-8",
+  "content_encoding": "gzip",
+  "retrieved_at": "2026-11-29T19:33:06Z",
+  "redirects": [
+    "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureInfrastructureBlog"
+  ]
+}
