@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "ca97fd61b64083e027d06941262c971a9f4479f96a6b39885058b83e5c9cc83f",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=7876",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=7876",
+  "url": "https://devblogs.microsoft.com/azure-sql/how-do-you-run-a-query-against-data-the-database-cant-read/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W46",
+  "current_revision": "6878a954785e9aa6c34ec8f13104cfb66d19c89d46f189d8a1a0efd4cdae26be",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

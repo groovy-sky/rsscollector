@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "1acbd8784dced36c89cfa48f0090f3ecff38dc818da5abf32e903386a518d57a",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=7951",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=7951",
+  "url": "https://devblogs.microsoft.com/azure-sql/fuzzy-string-matching-is-now-generally-available-across-microsoft-sql/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "11e2a4d67349a7343d98032baa1141b50c0a1c9057a8a34884128c152aaa6c62",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

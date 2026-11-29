@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "d22f63e24465055472e484498d083c4329eebc0191ae3140dbedb6cfb2e474e8",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=7966",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=7966",
+  "url": "https://devblogs.microsoft.com/azure-sql/build-locally-with-azure-sql-database-container-now-in-public-preview/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "8a01b95da2ed40e4455a61ea765f5899f7ea268af23fd7d2f13a705d59917596",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

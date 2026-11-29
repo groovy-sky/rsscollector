@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "a56bf9384be3a156629ddc6cd3f07e6294d76303b4f216cb9864c73cea448e67",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=7931",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=7931",
+  "url": "https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-at-microsoft-ignite-2026/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "8a78fa2e6f536411ad0fdaf8d5ef5ba93da0a4bde5262928574ccd7f1812e19a",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

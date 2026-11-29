@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "746779180e29beb7632a2ed779c1b67e4323acdde3b330b33bcba76e26a92bfc",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=7980",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=7980",
+  "url": "https://devblogs.microsoft.com/azure-sql/new-create-and-apply-wizards-in-ssms-preview/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "19d1779885f5f22cd0a9ac0334adab45287cc893de4add0ad6b9e7bfe69d293c",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

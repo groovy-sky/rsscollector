@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "080ac85cf51699db878ab97b974241c1f71f2b6be6855ce484346295319bf4f3",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=7939",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=7939",
+  "url": "https://devblogs.microsoft.com/azure-sql/dp-800-sql-ai-certification/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W46",
+  "current_revision": "940c95de0cba274fa0b30040cfe041946e4f23234d24167d489b5fe8d86ca9fd",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "2c01d19f10d21ac550e0ddb645556371cb9cccc298096bf2026119926fb4555a",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=8008",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=8008",
+  "url": "https://devblogs.microsoft.com/azure-sql/how-to-chunk-documents-in-azure-sql-database-for-rag/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "08fceb5e8ac2b73b61b7cb0d7a0dedf0d42072971320f3f393ba581e6c58365b",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}
