@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "a60911d4437c31cc9d11ac2aae6f3b3400a2d0432b71cdc2123ced3b44c673f3",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/cosmosdb/?p=13245",
+  "source_id": "https://devblogs.microsoft.com/cosmosdb/?p=13245",
+  "url": "https://devblogs.microsoft.com/cosmosdb/generally-available-control-shared-workloads-with-throughput-buckets-in-azure-cosmos-db/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "4d9a47d912d8128d43f2c5c7ee9e500ade0c1264d60637879bd021351ae0eac0",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

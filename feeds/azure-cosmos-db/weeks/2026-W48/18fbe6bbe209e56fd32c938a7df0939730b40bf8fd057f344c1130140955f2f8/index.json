@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "18fbe6bbe209e56fd32c938a7df0939730b40bf8fd057f344c1130140955f2f8",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/cosmosdb/?p=13320",
+  "source_id": "https://devblogs.microsoft.com/cosmosdb/?p=13320",
+  "url": "https://devblogs.microsoft.com/cosmosdb/all-or-nothing-distributed-transactions-in-azure-cosmos-db/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W48",
+  "current_revision": "5cf570804592a77881ca65c5b95aad6bf4a00c19387f1d02037b7ff68192a00c",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "823f4c96fab366a78875af360d6ad7a7ee340e6daee893f90a270a59e02d500e",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/cosmosdb/?p=13148",
+  "source_id": "https://devblogs.microsoft.com/cosmosdb/?p=13148",
+  "url": "https://devblogs.microsoft.com/cosmosdb/agentic-ci-cd-with-azure-cosmos-db-isolated-environments-for-a-swarm-of-ai-agents/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W44",
+  "current_revision": "46d89bf6fbccc59fc0c181b89d9c8c0c263aa7751c0140ac91bc63e74e491016",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

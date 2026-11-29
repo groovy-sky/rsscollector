@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "12fcfb650d57df01fbde45f73b03a57fb884282e4d4e0d9dfeb18b837a9e503f",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/cosmosdb/?p=13212",
+  "source_id": "https://devblogs.microsoft.com/cosmosdb/?p=13212",
+  "url": "https://devblogs.microsoft.com/cosmosdb/improve-search-relevance-with-semantic-reranking-and-bm25-score-projection-in-azure-cosmos-db/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "9ca2b1c246c3efafd107e6fab0ef7319b383cb8c23b3bb80a36c50ec5b61b201",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}

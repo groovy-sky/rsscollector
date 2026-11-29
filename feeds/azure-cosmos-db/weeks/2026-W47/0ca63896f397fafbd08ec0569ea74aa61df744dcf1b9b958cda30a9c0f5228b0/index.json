@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "0ca63896f397fafbd08ec0569ea74aa61df744dcf1b9b958cda30a9c0f5228b0",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/cosmosdb/?p=13043",
+  "source_id": "https://devblogs.microsoft.com/cosmosdb/?p=13043",
+  "url": "https://devblogs.microsoft.com/cosmosdb/announcing-the-general-availability-of-the-azure-cosmos-db-sdk-for-rust/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "ca52e4dd5997bc20da0c45f2fd2f9f79c333b8ca94bd3fb538b9f2601e6068bf",
+  "first_seen": "2026-11-29T20:03:19Z",
+  "last_seen": "2026-11-29T20:03:19Z"
+}
