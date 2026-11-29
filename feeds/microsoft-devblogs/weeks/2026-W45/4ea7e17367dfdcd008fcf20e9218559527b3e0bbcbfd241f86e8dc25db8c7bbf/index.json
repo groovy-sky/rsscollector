@@ -1,17 +1,13 @@
 {
-  "schema_version": 1,
-  "entry_key": "4ea7e17367dfdcd008fcf20e9218559527b3e0bbcbfd241f86e8dc25db8c7bbf",
-  "identity_basis": "id",
-  "identity": "https://devblogs.microsoft.com/?p=22671",
-  "source_id": "https://devblogs.microsoft.com/?p=22671",
-  "url": "https://devblogs.microsoft.com/blog/your-best-ax-fixes-are-hiding-in-agent-trajectories/",
-  "has_feed_content": true,
   "canonical_week": "2026-W45",
   "current_revision": "e3c518570d52923d1b9de733b02564a25bf7c049e9dd07f6f4a6a94245b0bde9",
-  "state": "Generally Available",
-  "state_revision": "e3c518570d52923d1b9de733b02564a25bf7c049e9dd07f6f4a6a94245b0bde9",
-  "area": "AI \u0026 Agent Engineering",
-  "area_revision": "e3c518570d52923d1b9de733b02564a25bf7c049e9dd07f6f4a6a94245b0bde9",
+  "entry_key": "4ea7e17367dfdcd008fcf20e9218559527b3e0bbcbfd241f86e8dc25db8c7bbf",
   "first_seen": "2026-11-22T06:51:26Z",
-  "last_seen": "2026-11-28T03:25:08Z"
+  "has_feed_content": true,
+  "identity": "https://devblogs.microsoft.com/?p=22671",
+  "identity_basis": "id",
+  "last_seen": "2026-11-28T03:25:08Z",
+  "schema_version": 1,
+  "source_id": "https://devblogs.microsoft.com/?p=22671",
+  "url": "https://devblogs.microsoft.com/blog/your-best-ax-fixes-are-hiding-in-agent-trajectories/"
 }

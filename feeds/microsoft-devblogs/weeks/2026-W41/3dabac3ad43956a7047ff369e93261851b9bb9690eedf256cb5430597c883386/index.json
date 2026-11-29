@@ -1,17 +1,13 @@
 {
-  "schema_version": 1,
-  "entry_key": "3dabac3ad43956a7047ff369e93261851b9bb9690eedf256cb5430597c883386",
-  "identity_basis": "id",
-  "identity": "https://devblogs.microsoft.com/?p=22486",
-  "source_id": "https://devblogs.microsoft.com/?p=22486",
-  "url": "https://devblogs.microsoft.com/blog/build-azure-canvases-with-canvas-authoring/",
-  "has_feed_content": true,
   "canonical_week": "2026-W41",
   "current_revision": "7a501231d5223d7e0871adea32c139d0f8a53da4c81153f091ad6458886e28be",
-  "state": "Generally Available",
-  "state_revision": "7a501231d5223d7e0871adea32c139d0f8a53da4c81153f091ad6458886e28be",
-  "area": "Web \u0026 App Platform",
-  "area_revision": "7a501231d5223d7e0871adea32c139d0f8a53da4c81153f091ad6458886e28be",
+  "entry_key": "3dabac3ad43956a7047ff369e93261851b9bb9690eedf256cb5430597c883386",
   "first_seen": "2026-11-22T06:51:26Z",
-  "last_seen": "2026-11-24T03:26:20Z"
+  "has_feed_content": true,
+  "identity": "https://devblogs.microsoft.com/?p=22486",
+  "identity_basis": "id",
+  "last_seen": "2026-11-24T03:26:20Z",
+  "schema_version": 1,
+  "source_id": "https://devblogs.microsoft.com/?p=22486",
+  "url": "https://devblogs.microsoft.com/blog/build-azure-canvases-with-canvas-authoring/"
 }
