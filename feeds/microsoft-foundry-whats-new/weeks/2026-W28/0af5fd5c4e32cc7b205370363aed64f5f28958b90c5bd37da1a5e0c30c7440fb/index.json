@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "0af5fd5c4e32cc7b205370363aed64f5f28958b90c5bd37da1a5e0c30c7440fb",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/foundry/?p=2739",
+  "source_id": "https://devblogs.microsoft.com/foundry/?p=2739",
+  "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-june-2026/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W28",
+  "current_revision": "a05297c7cb35b41034c0b2c822185e0b870ab543f8bad19f31331b46ee4b989b",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

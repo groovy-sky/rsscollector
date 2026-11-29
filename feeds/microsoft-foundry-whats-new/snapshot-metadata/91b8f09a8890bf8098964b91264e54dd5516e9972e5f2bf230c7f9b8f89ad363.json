@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-foundry-whats-new",
+  "hash": "91b8f09a8890bf8098964b91264e54dd5516e9972e5f2bf230c7f9b8f89ad363",
+  "bytes": 120383,
+  "requested_url": "https://devblogs.microsoft.com/foundry/category/whats-new/feed/",
+  "effective_url": "https://devblogs.microsoft.com/foundry/category/whats-new/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "W/\"227e9c7b03621ecd6f1a9f5824e4cfff\"",
+  "last_modified": "Tue, 24 Nov 2026 19:51:44 GMT",
+  "retrieved_at": "2026-11-29T20:03:20Z"
+}
