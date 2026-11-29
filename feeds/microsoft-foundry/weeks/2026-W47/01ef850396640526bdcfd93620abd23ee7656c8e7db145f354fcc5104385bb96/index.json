@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "01ef850396640526bdcfd93620abd23ee7656c8e7db145f354fcc5104385bb96",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/foundry/?p=3288",
+  "source_id": "https://devblogs.microsoft.com/foundry/?p=3288",
+  "url": "https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "4c751b2b336eba26b4ae6c0cb9139ec9144c45786f7f527e8f78556dc5b71439",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

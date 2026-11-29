@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "add9be21dc420329c7fafc656fb1145bbb9f53990a68a645149cad5868c33b3e",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/foundry/?p=3348",
+  "source_id": "https://devblogs.microsoft.com/foundry/?p=3348",
+  "url": "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "a9bcb46152ade30e26c743416abd773355809dac995497cb71c649067b6e19c6",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

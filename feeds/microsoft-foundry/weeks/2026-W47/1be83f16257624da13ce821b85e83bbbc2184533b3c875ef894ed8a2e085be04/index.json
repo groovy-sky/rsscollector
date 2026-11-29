@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "1be83f16257624da13ce821b85e83bbbc2184533b3c875ef894ed8a2e085be04",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/foundry/?p=3401",
+  "source_id": "https://devblogs.microsoft.com/foundry/?p=3401",
+  "url": "https://devblogs.microsoft.com/foundry/build-trusted-autonomous-agents-for-your-team-with-microsoft-foundry/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "8e7685b8710768199373272ea2bff809a866198db599cd0de924ee7262549edb",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

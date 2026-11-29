@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "0b50b1c40fc2add1f9bef9a60ca1006476e22cd0608be06495de01789564ee9e",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/foundry/?p=3334",
+  "source_id": "https://devblogs.microsoft.com/foundry/?p=3334",
+  "url": "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "c48f6c8a901560fc7a3f904f4e5638c0301b6c431aef545d75541d4eed553ef0",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}
