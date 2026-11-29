@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "1b84ba5a9afe81ad4520a3277bab3e25dabbf2db1704ecf72eaca6c9b337ab68",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/devops/?p=73638",
+  "source_id": "https://devblogs.microsoft.com/devops/?p=73638",
+  "url": "https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "1639a20ed7135f5dcc03372fc4e033dfafcf2d3e9511313df763d8980d35922d",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "e0dbaa33ed105b847e843d15dc109f3387f48306283f4a66efee8f47223216a7",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/devops/?p=73625",
+  "source_id": "https://devblogs.microsoft.com/devops/?p=73625",
+  "url": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "b75225c19e8e923d44eb09b71334017713d5f5c7e369eaf769bfc55795c51135",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

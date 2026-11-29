@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "c1ad660ae2c45ae355f5f06faa7bc6fb260df06f946519e4e832aace0359bd24",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/devops/?p=73618",
+  "source_id": "https://devblogs.microsoft.com/devops/?p=73618",
+  "url": "https://devblogs.microsoft.com/devops/october-2026-node-js-vulnerabilities-azure-devops-security-guidance/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W45",
+  "current_revision": "fe6a1564c2f51b0e18a2a2f02fe7d744cb0358d187f336a60662784a3476553a",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

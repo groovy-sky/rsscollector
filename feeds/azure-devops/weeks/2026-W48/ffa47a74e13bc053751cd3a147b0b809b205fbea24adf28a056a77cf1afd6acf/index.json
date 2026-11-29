@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "ffa47a74e13bc053751cd3a147b0b809b205fbea24adf28a056a77cf1afd6acf",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/devops/?p=73768",
+  "source_id": "https://devblogs.microsoft.com/devops/?p=73768",
+  "url": "https://devblogs.microsoft.com/devops/agentic-autofix-for-advanced-security-for-azure-devops-public-preview/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W48",
+  "current_revision": "a34c7bf6d75ae08b130302cb320d6061956565326eaf4fb00b2b63b28cce2e2b",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}
