@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-azure-infrastructure-blog",
+  "source_kind": "representative",
+  "requested_url": "https://aka.ms/MTC/RSS-Board-Footer?board.id=AzureInfrastructureBlog",
+  "body_sha256": "01ef1e83f1e6c46d88efed5290fedaca6f7e8d830baeace4dfd3a1e3aa04713c",
+  "capture_tool_version": "rsscollector-fixture-v1",
+  "parse_warnings": [],
+  "verification": "UNVERIFIED",
+  "limitations": [
+    "not a capture from the configured live endpoint",
+    "live parsing and endpoint availability are not established"
+  ]
+}

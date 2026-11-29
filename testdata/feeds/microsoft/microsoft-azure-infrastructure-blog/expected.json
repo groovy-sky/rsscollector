@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-azure-infrastructure-blog",
+  "format": "rss",
+  "entry_count": 3,
+  "entries": [
+    {
+      "identity_basis": "id",
+      "title": "Original infrastructure update one",
+      "url": "https://example.test/azure-infrastructure-blog/original-one",
+      "entry_key": "e3c903167cc2f79098f49fc9594c6bb936b027771838122f3177480b4d250d07",
+      "content_hash": "e5e4f888501f430d62c4076b9989043e1607a6e0d748a90e2d8aeb08b094964c"
+    },
+    {
+      "identity_basis": "id",
+      "title": "Representative infrastructure update two",
+      "url": "https://example.test/azure-infrastructure-blog/representative-two",
+      "entry_key": "3235706b8c8315a7d79abe39a94610efc1c435c38f2110dde05582f659dad0ee",
+      "content_hash": "c6c8b120cac7a36c4d9f1b2b109a4e90904fa42b0a3ce680c8fbb10c5e0c78d5"
+    },
+    {
+      "identity_basis": "id",
+      "title": "Representative infrastructure update three",
+      "url": "https://example.test/azure-infrastructure-blog/representative-three",
+      "entry_key": "1a2755ae98f85e387d1a6f4d93d9c7cfc31ee9c95418d20bbed5f427993b94fb",
+      "content_hash": "12f3a239fb0eb1c8545e752b37031bceac4a524add8704cc5b078c9721d567c6"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Microsoft feed compatibility fixtures
 
 The committed `original.xml` files are minimal, non-provider-specific
-representative fixtures. They exercise fields and formats relevant to the six
+representative fixtures. They exercise fields and formats relevant to the
 configured endpoints without redistributing current Microsoft article text or
 requiring network access in CI.
 

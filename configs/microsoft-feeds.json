@@ -2,7 +2,7 @@
   "schema_version": 1,
   "data_dir": "./data/microsoft",
   "max_run_seconds": 1200,
-  "max_feeds_per_run": 3,
+  "max_feeds_per_run": 4,
   "http": {
     "timeout_seconds": 30,
     "max_body_bytes": 8388608,
@@ -43,6 +43,11 @@
     {
       "id": "microsoft-devblogs",
       "url": "https://devblogs.microsoft.com/feed",
+      "enabled": true
+    },
+    {
+      "id": "microsoft-azure-infrastructure-blog",
+      "url": "https://aka.ms/MTC/RSS-Board-Footer?board.id=AzureInfrastructureBlog",
       "enabled": true
     }
   ]

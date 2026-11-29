@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>Representative Azure Infrastructure Blog feed</title>
+    <link>https://example.test/azure-infrastructure-blog/</link>
+    <description>Representative fixture for the MTC board feed</description>
+    <pubDate>Fri, 15 Nov 2025 12:00:00 GMT</pubDate>
+    <dc:creator>AzureInfrastructureBlog</dc:creator>
+    <dc:date>2025-11-15T12:00:00Z</dc:date>
+    <item>
+      <title>Original infrastructure update one</title>
+      <link>https://example.test/azure-infrastructure-blog/original-one</link>
+      <description>&lt;DIV dir="ltr" lang="en"&gt;
+&lt;H2&gt;Original infrastructure update one&lt;/H2&gt;
+&lt;P&gt;This representative article includes the complete body supplied by the feed.&lt;/P&gt;
+&lt;/DIV&gt;</description>
+      <guid>https://example.test/azure-infrastructure-blog/original-one</guid>
+      <pubDate>Thu, 13 Nov 2025 18:00:00 GMT</pubDate>
+      <dc:creator>Infrastructure Author One</dc:creator>
+      <dc:date>2025-11-13T18:00:00Z</dc:date>
+    </item>
+    <item>
+      <title>Representative infrastructure update two</title>
+      <link>https://example.test/azure-infrastructure-blog/representative-two</link>
+      <description>&lt;DIV&gt;&lt;P&gt;A second article with &lt;STRONG&gt;full HTML content&lt;/STRONG&gt; in the RSS description.&lt;/P&gt;&lt;/DIV&gt;</description>
+      <guid>https://example.test/azure-infrastructure-blog/representative-two</guid>
+      <pubDate>Tue, 11 Nov 2025 09:30:00 GMT</pubDate>
+      <dc:creator>Infrastructure Author Two</dc:creator>
+      <dc:date>2025-11-11T09:30:00Z</dc:date>
+    </item>
+    <item>
+      <title>Representative infrastructure update three</title>
+      <link>https://example.test/azure-infrastructure-blog/representative-three</link>
+      <description>&lt;P&gt;A final article with a stable GUID matching its canonical link.&lt;/P&gt;</description>
+      <guid>https://example.test/azure-infrastructure-blog/representative-three</guid>
+      <pubDate>Mon, 10 Nov 2025 16:45:00 GMT</pubDate>
+      <dc:creator>Infrastructure Author Three</dc:creator>
+      <dc:date>2025-11-10T16:45:00Z</dc:date>
+    </item>
+  </channel>
+</rss>

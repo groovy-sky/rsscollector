@@ -122,10 +122,13 @@ The Microsoft configuration publishes these isolated archives:
 | `rss/microsoft-blogs` | https://blogs.microsoft.com/?feed=rss2 |
 | `rss/microsoft-azure-updates` | https://www.microsoft.com/releasecommunications/api/v2/azure/rss |
 | `rss/microsoft-devblogs` | https://devblogs.microsoft.com/feed |
+| `rss/microsoft-azure-infrastructure-blog` | https://aka.ms/MTC/RSS-Board-Footer?board.id=AzureInfrastructureBlog |
 
-All three archives retain complete text supplied by their feeds. The Azure
-archive also enriches source-truncated descriptions from Microsoft's
-Release Communications JSON API; no arbitrary linked page is fetched.
+All four archives retain complete text supplied by their feeds. The Azure
+Updates archive also enriches source-truncated descriptions from Microsoft's
+Release Communications JSON API; no arbitrary linked page is fetched. The
+Azure Infrastructure Blog feed is resolved through its Microsoft short URL and
+stores the full HTML supplied in each RSS description as plain text.
 
 The archive path is deliberately batched:
 
@@ -198,9 +201,9 @@ use bounded OData batches and share the feed HTTP timeout, body, redirect,
 network, and total request budgets. Remote provider failures are reported as
 warnings and never prevent the underlying RSS record from being committed;
 local artifact corruption or write failures remain explicit storage failures.
-The Microsoft Azure feed uses this mode because its RSS descriptions are
-source-truncated while the public Release Communications JSON API supplies
-the complete description. Linked web pages are not scraped.
+The Microsoft Azure Updates feed uses this mode because its RSS descriptions
+are source-truncated while the public Release Communications JSON API
+supplies the complete description. Linked web pages are not scraped.
 
 Retry backoff is persisted as `next_retry_at`; scheduled invocations do not
 sleep. `Retry-After` is honored, and transient `429` and selected `5xx` responses
@@ -217,7 +220,7 @@ change TLS verification or the public-destination policy.
 
 ## Microsoft compatibility suite
 
-`configs/microsoft-feeds.json` contains the three actively archived Microsoft
+`configs/microsoft-feeds.json` contains the four actively archived Microsoft
 targets. Normal tests use reviewed, synthetic representative fixtures in
 `testdata/feeds/microsoft/` so CI never depends on the network or redistributes
 current article content. Their capture records explicitly remain `UNVERIFIED`
