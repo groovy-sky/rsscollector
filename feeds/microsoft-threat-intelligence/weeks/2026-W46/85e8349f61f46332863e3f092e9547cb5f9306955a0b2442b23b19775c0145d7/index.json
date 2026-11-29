@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "85e8349f61f46332863e3f092e9547cb5f9306955a0b2442b23b19775c0145d7",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=150990",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=150990",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W46",
+  "current_revision": "eeae024f4beb74860c17477cf4517fb8583aba69d9992e03ac988429a811b10e",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

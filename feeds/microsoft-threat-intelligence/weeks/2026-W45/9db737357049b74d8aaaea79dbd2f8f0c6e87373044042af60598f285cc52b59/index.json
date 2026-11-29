@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "9db737357049b74d8aaaea79dbd2f8f0c6e87373044042af60598f285cc52b59",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=150836",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=150836",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W45",
+  "current_revision": "5da0709d86700fa5f43c9422b00d0baea9008269301ace41257f35b4e11f097b",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

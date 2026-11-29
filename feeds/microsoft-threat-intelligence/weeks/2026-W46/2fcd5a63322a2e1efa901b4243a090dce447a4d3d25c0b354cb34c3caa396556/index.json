@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "2fcd5a63322a2e1efa901b4243a090dce447a4d3d25c0b354cb34c3caa396556",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=150905",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=150905",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W46",
+  "current_revision": "f97a540eb8748a3cac215811f67c9022e3b2eda3764b0492c523fc4818fb0c20",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

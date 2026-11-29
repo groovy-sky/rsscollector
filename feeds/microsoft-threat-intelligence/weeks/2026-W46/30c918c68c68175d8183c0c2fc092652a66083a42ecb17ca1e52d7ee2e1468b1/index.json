@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "30c918c68c68175d8183c0c2fc092652a66083a42ecb17ca1e52d7ee2e1468b1",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=150921",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=150921",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W46",
+  "current_revision": "a55dd8b4f47191df3eea1c6ff1f9f6cf16b67c16b770e90752f919e3113abd9a",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

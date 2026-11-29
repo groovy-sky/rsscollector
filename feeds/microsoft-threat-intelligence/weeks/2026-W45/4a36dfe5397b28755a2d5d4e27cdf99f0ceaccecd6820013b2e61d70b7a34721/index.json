@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "4a36dfe5397b28755a2d5d4e27cdf99f0ceaccecd6820013b2e61d70b7a34721",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=150857",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=150857",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W45",
+  "current_revision": "c01e91491d0feb6a1c85ba6048f44151309603935b14c33b84194ecfcbfa5947",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}
