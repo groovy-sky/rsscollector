@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "d90fb6253c0ae7a67f986410f4c5e03783db01a5962afc7f918c25a531edd930",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=54760",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=54760",
+  "url": "https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W44",
+  "current_revision": "bd3fff0678c60c54d9cfc55deeba78b5e9461395c478ec858c64deac1bd156aa",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

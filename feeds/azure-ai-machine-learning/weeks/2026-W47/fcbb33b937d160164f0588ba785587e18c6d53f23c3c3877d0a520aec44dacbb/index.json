@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "fcbb33b937d160164f0588ba785587e18c6d53f23c3c3877d0a520aec44dacbb",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55141",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55141",
+  "url": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "d0fdb05dd8bd090614aba42001c5ce35f8f99ddfdafb62bcbdc0b83fa277b796",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

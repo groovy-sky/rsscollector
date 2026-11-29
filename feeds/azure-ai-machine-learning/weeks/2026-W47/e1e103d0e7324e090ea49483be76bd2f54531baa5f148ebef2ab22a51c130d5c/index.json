@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "e1e103d0e7324e090ea49483be76bd2f54531baa5f148ebef2ab22a51c130d5c",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55161",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55161",
+  "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "ec828c8e80d27dc72724107771bd8ab7b340f5fc1c59177b0cfb041ba32c159a",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}
