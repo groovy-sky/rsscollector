@@ -1,16 +1,12 @@
 {
-  "schema_version": 1,
-  "entry_key": "42951f121d9f4aa6f05cfcc5f831642fc616ad51eca4007c1572acf2f2768b23",
-  "identity_basis": "id",
-  "identity": "579162",
-  "source_id": "579162",
-  "url": "https://azure.microsoft.com/updates?id=579162",
   "canonical_week": "2026-W45",
   "current_revision": "67b15292b8ff475ad6deecd1dee134871210f26477334b26709f50efcbf09797",
-  "state": "Preview",
-  "state_revision": "67b15292b8ff475ad6deecd1dee134871210f26477334b26709f50efcbf09797",
-  "area": "Storage \u0026 Backup",
-  "area_revision": "67b15292b8ff475ad6deecd1dee134871210f26477334b26709f50efcbf09797",
+  "entry_key": "42951f121d9f4aa6f05cfcc5f831642fc616ad51eca4007c1572acf2f2768b23",
   "first_seen": "2026-11-22T06:51:25Z",
-  "last_seen": "2026-11-23T03:27:46Z"
+  "identity": "579162",
+  "identity_basis": "id",
+  "last_seen": "2026-11-23T03:27:46Z",
+  "schema_version": 1,
+  "source_id": "579162",
+  "url": "https://azure.microsoft.com/updates?id=579162"
 }

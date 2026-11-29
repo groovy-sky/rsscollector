@@ -7,10 +7,6 @@
   "url": "https://azure.microsoft.com/updates?id=581120",
   "canonical_week": "2026-W47",
   "current_revision": "8d594bcbb2aa7534bb9fd4b246a888de1d0cfbc420e1f7a1737212b3542724e2",
-  "state": "Preview",
-  "state_revision": "8d594bcbb2aa7534bb9fd4b246a888de1d0cfbc420e1f7a1737212b3542724e2",
-  "area": "Compute \u0026 Virtualization",
-  "area_revision": "8d594bcbb2aa7534bb9fd4b246a888de1d0cfbc420e1f7a1737212b3542724e2",
   "first_seen": "2026-11-22T06:51:25Z",
-  "last_seen": "2026-11-29T03:26:05Z"
+  "last_seen": "2026-11-29T19:33:03Z"
 }

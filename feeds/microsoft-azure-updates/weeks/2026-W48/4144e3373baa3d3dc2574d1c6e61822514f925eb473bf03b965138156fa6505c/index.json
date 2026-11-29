@@ -7,10 +7,6 @@
   "url": "https://azure.microsoft.com/updates?id=581303",
   "canonical_week": "2026-W48",
   "current_revision": "01eabfbebeee21245a4b5239f8049befc07ab21e074420e0456d05d9f759b94f",
-  "state": "Generally Available",
-  "state_revision": "01eabfbebeee21245a4b5239f8049befc07ab21e074420e0456d05d9f759b94f",
-  "area": "Storage \u0026 Backup",
-  "area_revision": "01eabfbebeee21245a4b5239f8049befc07ab21e074420e0456d05d9f759b94f",
   "first_seen": "2026-11-25T03:26:42Z",
-  "last_seen": "2026-11-29T03:26:05Z"
+  "last_seen": "2026-11-29T19:33:03Z"
 }
