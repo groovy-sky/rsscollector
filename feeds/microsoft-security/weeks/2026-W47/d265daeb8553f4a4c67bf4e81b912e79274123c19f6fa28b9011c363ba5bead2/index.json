@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "d265daeb8553f4a4c67bf4e81b912e79274123c19f6fa28b9011c363ba5bead2",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151039",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151039",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "ce63eb8aa89f690e77a1b5af5c0f79a29e1c188ea88d46c1b094470916a47a1f",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "997dfec16aeb02605ed37d96c7c5cb83d94b772b16b39616d880fd53de00731a",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151048",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151048",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "ea34711ff631050038edebf9226af9839d38c6c08e89c39141fb06d5335d42d1",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

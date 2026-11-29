@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "4532129901ca7028724d932c3801236634d29cd9a2cc7a6433b79da1a2372756",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=150973",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=150973",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "da2f0960d76ad00c91c8d1f99aeebaf72e86df3197d3d37571330ad2082ca244",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

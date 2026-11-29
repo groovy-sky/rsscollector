@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "bb9f2c011a93377161c5f21414d108360458edeea17798fc3f917982f3b9bde8",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151026",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151026",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "55fbe4756a3067ca37a919c8d4c6ac4be083b02e9409ec20ca96739c97411ba2",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

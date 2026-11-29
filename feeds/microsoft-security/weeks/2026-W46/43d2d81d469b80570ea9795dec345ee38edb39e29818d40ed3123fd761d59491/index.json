@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "43d2d81d469b80570ea9795dec345ee38edb39e29818d40ed3123fd761d59491",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=150915",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=150915",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W46",
+  "current_revision": "67be7c49bc4337cc4ee5c4cb4cc63d5a1bf793575f2886a32f16e9a5c3fe52e3",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

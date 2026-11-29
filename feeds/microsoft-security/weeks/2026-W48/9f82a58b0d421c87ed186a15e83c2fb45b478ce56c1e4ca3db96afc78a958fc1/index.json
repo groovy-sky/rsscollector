@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "9f82a58b0d421c87ed186a15e83c2fb45b478ce56c1e4ca3db96afc78a958fc1",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151158",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151158",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W48",
+  "current_revision": "321ef5c88d8b57d014aadf28ac7a1ad0376a083c99ebaec085272c429472538e",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}
