@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "c4c1d57c5d1f88014d477eb4db3e16b17359934c1aa26f983b5912842184ce5b",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=53455",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=53455",
+  "url": "https://azure.microsoft.com/en-us/blog/managed-postgresql-vs-self-hosted-postgresql-key-benefits-and-trade-offs/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W35",
+  "current_revision": "a90ecc4238d2a7b72d2b628b409d089c8179b35b41f7d3125d2ccf4cf6a2ba18",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

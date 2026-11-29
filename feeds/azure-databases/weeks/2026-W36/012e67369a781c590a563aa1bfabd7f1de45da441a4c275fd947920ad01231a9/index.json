@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "012e67369a781c590a563aa1bfabd7f1de45da441a4c275fd947920ad01231a9",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=53628",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=53628",
+  "url": "https://azure.microsoft.com/en-us/blog/enterprise-ai-transformation-relies-on-the-end-to-end-platform-azure-was-built-for-this-moment/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W36",
+  "current_revision": "85bdd14433fa38a3787fb3ec55807c994e276b9d10aa9cff4943d948940d3dde",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

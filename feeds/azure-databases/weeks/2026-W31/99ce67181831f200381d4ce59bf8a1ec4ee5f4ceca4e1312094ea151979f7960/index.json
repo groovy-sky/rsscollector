@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "99ce67181831f200381d4ce59bf8a1ec4ee5f4ceca4e1312094ea151979f7960",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=52984",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=52984",
+  "url": "https://azure.microsoft.com/en-us/blog/what-customers-value-most-in-microsoft-databases-from-reliability-to-ai-readiness/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W31",
+  "current_revision": "477a5b665ca71795ed9d9becc771c231d640218e120f915519712a1c77c901f3",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}
