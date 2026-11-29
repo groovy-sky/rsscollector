@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "c6a35ab087c654a41319c4147a7678bec4caa2a23e81ee4f71bf6677ec50be9d",
+  "identity_basis": "id",
+  "identity": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Tune-the-performance-of-your-medallion-pipeline-in-Fabric-Data/ba-p/5377545",
+  "source_id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Tune-the-performance-of-your-medallion-pipeline-in-Fabric-Data/ba-p/5377545",
+  "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Tune-the-performance-of-your-medallion-pipeline-in-Fabric-Data/ba-p/5377545",
+  "canonical_week": "2026-W48",
+  "current_revision": "a62e0194ded45d3967ed2e19f0f2dee7ee2ce13387435b8569fc65192ce83558",
+  "first_seen": "2026-11-29T20:03:18Z",
+  "last_seen": "2026-11-29T20:03:18Z"
+}

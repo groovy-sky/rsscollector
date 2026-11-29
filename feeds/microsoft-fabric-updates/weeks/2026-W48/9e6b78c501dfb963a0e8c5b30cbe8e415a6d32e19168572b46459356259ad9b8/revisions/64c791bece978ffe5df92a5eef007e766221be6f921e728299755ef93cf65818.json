@@ -1,0 +1,6 @@
+{
+  "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Enable-Azure-Blob-Storage-Events-Without-Compromising-Your/ba-p/5408564",
+  "title": "Enable Azure Blob Storage Events Without Compromising Your Tenant Private Links Policy",
+  "published_at": 1795464000,
+  "summary": "Learn how to keep Microsoft Fabric tenant private links enabled while allowing approved Azure Blob Storage events through workspace Resource Instance Rules."
+}
