@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "c090a1170d2522034839489c2f7b77768c41e57fb4c83cbe94b949a706f95023",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=53462",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=53462",
+  "url": "https://azure.microsoft.com/en-us/blog/the-patch-window-is-collapsing-why-security-needs-a-new-control-plane/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W35",
+  "current_revision": "4427fd69733ea0dff8bb3d2c724d8fc757ad975b9ff5a28ed87a6d97a6cbbba8",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

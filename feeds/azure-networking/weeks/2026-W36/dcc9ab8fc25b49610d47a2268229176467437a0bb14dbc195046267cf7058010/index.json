@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "dcc9ab8fc25b49610d47a2268229176467437a0bb14dbc195046267cf7058010",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=53561",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=53561",
+  "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-multicloud-interconnect-for-aws/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W36",
+  "current_revision": "bd718cdbd3e32e88b18b09086da23295d1e5d23ad44680c892d031f568dab814",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

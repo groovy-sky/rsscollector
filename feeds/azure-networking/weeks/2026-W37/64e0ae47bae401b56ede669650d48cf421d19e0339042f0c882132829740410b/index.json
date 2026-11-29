@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "64e0ae47bae401b56ede669650d48cf421d19e0339042f0c882132829740410b",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=53717",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=53717",
+  "url": "https://azure.microsoft.com/en-us/blog/two-zones-or-three-a-design-framework-for-zone-resilient-azure-workloads/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W37",
+  "current_revision": "017d103f8e8e8661a1798e2171e4064cc396ae54b1e0640461f7ba74082cf4b7",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

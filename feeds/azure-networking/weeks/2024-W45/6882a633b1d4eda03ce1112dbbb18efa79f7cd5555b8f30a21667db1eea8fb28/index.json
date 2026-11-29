@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "6882a633b1d4eda03ce1112dbbb18efa79f7cd5555b8f30a21667db1eea8fb28",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=37317",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=37317",
+  "url": "https://azure.microsoft.com/en-us/blog/unlocking-the-future-azure-networking-updates-on-security-reliability-and-high-availability/",
+  "has_feed_content": true,
+  "canonical_week": "2024-W45",
+  "current_revision": "535f9bc152e8a3546fd78ada1c7bf1220740c3da78b9250b84fc8c79221675e2",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

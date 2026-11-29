@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "c944375b508c2147d764fc8951acfdd005f0c091852b292fc1917e0b6069a1f1",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=38273",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=38273",
+  "url": "https://azure.microsoft.com/en-us/blog/navigating-the-2024-holiday-season-insights-into-azures-ddos-defense/",
+  "has_feed_content": true,
+  "canonical_week": "2025-W05",
+  "current_revision": "b66d83f7009086e5183f7431eb92bfd12a39f89b9462edefef86480bed52acdf",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}
