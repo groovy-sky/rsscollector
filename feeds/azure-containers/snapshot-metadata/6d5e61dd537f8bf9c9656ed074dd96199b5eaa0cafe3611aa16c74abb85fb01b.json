@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "azure-containers",
+  "hash": "6d5e61dd537f8bf9c9656ed074dd96199b5eaa0cafe3611aa16c74abb85fb01b",
+  "bytes": 51609,
+  "requested_url": "https://azure.microsoft.com/en-us/blog/category/containers/feed/",
+  "effective_url": "https://azure.microsoft.com/en-us/blog/category/containers/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "\"a87e83a6c778a370ab5ff679a7f2c0b2-gzip\"",
+  "last_modified": "Thu, 19 Nov 2026 14:11:24 GMT",
+  "retrieved_at": "2026-11-29T20:03:20Z"
+}

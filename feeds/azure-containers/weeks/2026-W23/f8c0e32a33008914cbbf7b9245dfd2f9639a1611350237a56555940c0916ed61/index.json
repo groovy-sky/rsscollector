@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "f8c0e32a33008914cbbf7b9245dfd2f9639a1611350237a56555940c0916ed61",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=51320",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=51320",
+  "url": "https://azure.microsoft.com/en-us/blog/new-azure-cobalt-200-vms-deliver-50-performance-improvement-fully-optimized-for-modern-agentic-ai-workloads/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W23",
+  "current_revision": "99a36639f13a8f2068dc414b382a23c59d115b516bec52f405452e9c942928d1",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

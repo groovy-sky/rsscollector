@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "025c8774e9e0011ed118d013795fec589b292cf3b696a410307e6849fdf59d60",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=54554",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=54554",
+  "url": "https://azure.microsoft.com/en-us/blog/evolving-the-cloud-native-foundation-for-the-next-generation-of-ai/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W42",
+  "current_revision": "c376ee1ef55108b291cd64c83d8350061732bf234bf67a112e127843da04e73b",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

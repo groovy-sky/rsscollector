@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "b31bd50385bcd1cacf47a705a7e7e0b3374374a5747390102248944df2e89c1b",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=52330",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=52330",
+  "url": "https://azure.microsoft.com/en-us/blog/accelerate-modern-linux-workloads-with-azure-files/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W27",
+  "current_revision": "1892c014225186260e055243e34da2ae3d9e547b96e5f85409877897edbfa3d0",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}

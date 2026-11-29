@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "370ba7c73675bb79a626dde778bcd34f428dad6f8a72e6f54fca8afa43dcc2af",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=51116",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=51116",
+  "url": "https://azure.microsoft.com/en-us/blog/powering-multi-cluster-workloads-with-seamless-cross-cluster-networking-for-azure-kubernetes-fleet-manager/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W21",
+  "current_revision": "d5a459d3c2bdf31acc8b0c292724da4caf3475e446ad043c4ec42804880a2743",
+  "first_seen": "2026-11-29T20:03:20Z",
+  "last_seen": "2026-11-29T20:03:20Z"
+}
