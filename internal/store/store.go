@@ -15,7 +15,6 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/groovy-sky/msfeed/internal/classify"
 	"github.com/groovy-sky/msfeed/internal/parse"
 )
 
@@ -76,10 +75,6 @@ type EntryIndex struct {
 	CanonicalWeek   string   `json:"canonical_week"`
 	WeekAliases     []string `json:"week_aliases,omitempty"`
 	CurrentRevision string   `json:"current_revision"`
-	State           string   `json:"state,omitempty"`
-	StateRevision   string   `json:"state_revision,omitempty"`
-	Area            string   `json:"area,omitempty"`
-	AreaRevision    string   `json:"area_revision,omitempty"`
 	FirstSeen       string   `json:"first_seen"`
 	LastSeen        string   `json:"last_seen"`
 }
@@ -113,27 +108,14 @@ type EnrichmentRecord struct {
 	RetrievedAt   string `json:"retrieved_at"`
 }
 
-type ClassificationRecord struct {
-	SchemaVersion int    `json:"schema_version"`
-	EntryKey      string `json:"entry_key"`
-	EntryRevision string `json:"entry_revision"`
-	Provider      string `json:"provider"`
-	State         string `json:"state"`
-	Area          string `json:"area,omitempty"`
-	InputSHA256   string `json:"input_sha256"`
-	ClassifiedAt  string `json:"classified_at"`
-}
-
 type FeedCounts struct {
-	EntriesSeen             int `json:"entries_seen"`
-	NewEntries              int `json:"new_entries"`
-	Revisions               int `json:"revisions"`
-	Unchanged               int `json:"unchanged"`
-	Enrichments             int `json:"enrichments,omitempty"`
-	EnrichmentRevisions     int `json:"enrichment_revisions,omitempty"`
-	EnrichmentDeferred      int `json:"enrichment_deferred,omitempty"`
-	Classifications         int `json:"classifications,omitempty"`
-	ClassificationRevisions int `json:"classification_revisions,omitempty"`
+	EntriesSeen         int `json:"entries_seen"`
+	NewEntries          int `json:"new_entries"`
+	Revisions           int `json:"revisions"`
+	Unchanged           int `json:"unchanged"`
+	Enrichments         int `json:"enrichments,omitempty"`
+	EnrichmentRevisions int `json:"enrichment_revisions,omitempty"`
+	EnrichmentDeferred  int `json:"enrichment_deferred,omitempty"`
 }
 
 type FeedConfig struct {
@@ -192,6 +174,49 @@ func (s *Store) SaveState(feedID string, state State) error {
 		return err
 	}
 	return writeJSON(filepath.Join(dir, "state.json"), state)
+}
+
+func (s *Store) RemoveLegacyClassifications(feedID string) error {
+	feedDir := s.feedDir(feedID)
+	err := filepath.WalkDir(feedDir, func(path string, entry os.DirEntry, walkErr error) error {
+		if walkErr != nil {
+			return fmt.Errorf("walk %s: %w", path, walkErr)
+		}
+		if entry.Type()&os.ModeSymlink != 0 {
+			return fmt.Errorf("legacy classification path %q is a symlink", path)
+		}
+		if entry.IsDir() {
+			return nil
+		}
+		switch entry.Name() {
+		case "classification.json":
+			if err := os.Remove(path); err != nil {
+				return fmt.Errorf("remove legacy classification %s: %w", path, err)
+			}
+		case "index.json":
+			var index map[string]json.RawMessage
+			if err := readJSON(path, &index); err != nil {
+				return fmt.Errorf("read legacy entry index %s: %w", path, err)
+			}
+			changed := false
+			for _, field := range []string{"state", "state_revision", "area", "area_revision"} {
+				if _, ok := index[field]; ok {
+					delete(index, field)
+					changed = true
+				}
+			}
+			if changed {
+				if err := writeJSON(path, index); err != nil {
+					return fmt.Errorf("rewrite legacy entry index %s: %w", path, err)
+				}
+			}
+		}
+		return nil
+	})
+	if errors.Is(err, os.ErrNotExist) {
+		return nil
+	}
+	return err
 }
 
 func (s *Store) SaveSnapshot(feedID string, body []byte, metadata SnapshotMetadata) error {
@@ -360,12 +385,6 @@ func (s *Store) SaveEntry(entry parse.Entry, observedAt time.Time) (newEntry, ch
 		newEntry = true
 	} else {
 		index.CurrentRevision = entry.ContentHash
-		if changed {
-			index.State = ""
-			index.StateRevision = ""
-			index.Area = ""
-			index.AreaRevision = ""
-		}
 		if index.Identity == "" {
 			index.Identity = identity
 		}
@@ -456,75 +475,6 @@ func (s *Store) EntriesNeedingEnrichment(
 	return entries, nil
 }
 
-func (s *Store) EntriesNeedingClassification(
-	feedID, provider string,
-) ([]parse.Entry, error) {
-	if strings.TrimSpace(provider) == "" {
-		return nil, errors.New("classification provider is required")
-	}
-	current, err := s.loadCurrentEntries(feedID)
-	if err != nil {
-		return nil, err
-	}
-	entries := make([]parse.Entry, 0)
-	for _, stored := range current {
-		entry, err := s.entryWithEnrichment(stored)
-		if err != nil {
-			return nil, err
-		}
-		inputHash := classify.InputHash(classify.Input(entry))
-		var record ClassificationRecord
-		err = readJSON(filepath.Join(stored.base, "classification.json"), &record)
-		if errors.Is(err, os.ErrNotExist) {
-			entries = append(entries, entry)
-			continue
-		}
-		if err != nil {
-			return nil, fmt.Errorf("read classification for %s: %w", entry.EntryKey, err)
-		}
-		if record.SchemaVersion != 1 {
-			return nil, fmt.Errorf(
-				"unsupported classification schema version %d for %s",
-				record.SchemaVersion, entry.EntryKey,
-			)
-		}
-		if record.EntryKey != entry.EntryKey {
-			return nil, fmt.Errorf("classification does not match entry %s", entry.EntryKey)
-		}
-		if !classify.ValidState(record.State) {
-			return nil, fmt.Errorf(
-				"classification for %s has invalid state %q", entry.EntryKey, record.State,
-			)
-		}
-		if record.Area != "" && !classify.ValidArea(record.Area) {
-			return nil, fmt.Errorf(
-				"classification for %s has invalid area %q", entry.EntryKey, record.Area,
-			)
-		}
-		if _, err := time.Parse(time.RFC3339, record.ClassifiedAt); err != nil {
-			return nil, fmt.Errorf(
-				"invalid classification time for %s: %w", entry.EntryKey, err,
-			)
-		}
-		index := stored.index
-		currentMatch := record.EntryRevision == index.CurrentRevision &&
-			record.Provider == provider && record.InputSHA256 == inputHash
-		indexMatch := index.StateRevision == index.CurrentRevision &&
-			index.State == record.State
-		areaMatch := index.AreaRevision == index.CurrentRevision &&
-			index.Area == record.Area
-		if record.Area != "" && currentMatch && indexMatch && areaMatch {
-			continue
-		}
-		if index.StateRevision == index.CurrentRevision &&
-			index.State != record.State && currentMatch {
-			return nil, fmt.Errorf("entry index and classification disagree for %s", entry.EntryKey)
-		}
-		entries = append(entries, entry)
-	}
-	return entries, nil
-}
-
 type currentStoredEntry struct {
 	entry    parse.Entry
 	index    EntryIndex
@@ -584,22 +534,6 @@ func (s *Store) loadCurrentEntries(feedID string) ([]currentStoredEntry, error) 
 		})
 	}
 	return entries, nil
-}
-
-func (s *Store) entryWithEnrichment(stored currentStoredEntry) (parse.Entry, error) {
-	record, err := readCurrentEnrichment(stored)
-	if err != nil {
-		return parse.Entry{}, err
-	}
-	entry := stored.entry
-	if record.Content != "" && record.Content != entry.Summary {
-		if entry.Content == "" {
-			entry.Content = record.Content
-		} else {
-			entry.Content += "\n" + record.Content
-		}
-	}
-	return entry, nil
 }
 
 func readCurrentEnrichment(stored currentStoredEntry) (EnrichmentRecord, error) {
@@ -804,100 +738,6 @@ func (record EnrichmentRecord) Hash() string {
 func sameEnrichment(left, right EnrichmentRecord) bool {
 	left.RetrievedAt = ""
 	right.RetrievedAt = ""
-	return left == right
-}
-
-func (s *Store) SaveClassification(
-	entry parse.Entry,
-	record ClassificationRecord,
-) (newRecord, changed bool, err error) {
-	if entry.EntryKey == "" || entry.ContentHash == "" {
-		return false, false, errors.New("entry identity and revision are required for classification")
-	}
-	if record.SchemaVersion == 0 {
-		record.SchemaVersion = 1
-	}
-	if record.SchemaVersion != 1 {
-		return false, false, fmt.Errorf("unsupported classification schema version %d", record.SchemaVersion)
-	}
-	if record.EntryKey != entry.EntryKey || record.EntryRevision != entry.ContentHash {
-		return false, false, errors.New("classification record does not match its entry revision")
-	}
-	if strings.TrimSpace(record.Provider) == "" {
-		return false, false, errors.New("classification provider is required")
-	}
-	if !classify.ValidState(record.State) {
-		return false, false, fmt.Errorf("invalid classification state %q", record.State)
-	}
-	if !classify.ValidArea(record.Area) {
-		return false, false, fmt.Errorf("invalid classification area %q", record.Area)
-	}
-	inputHash := classify.InputHash(classify.Input(entry))
-	if record.InputSHA256 != inputHash {
-		return false, false, errors.New("classification input hash does not match the entry")
-	}
-	if _, err := time.Parse(time.RFC3339Nano, record.ClassifiedAt); err != nil {
-		return false, false, fmt.Errorf("invalid classification time: %w", err)
-	}
-
-	location, found, err := s.entryLocation(entry.FeedID, entry.EntryKey)
-	if err != nil {
-		return false, false, err
-	}
-	if !found {
-		return false, false, errors.New("entry location is missing")
-	}
-	if !sameIdentity(location, entry, entryIdentity(entry)) {
-		return false, false, errors.New("entry location collides with a different identity")
-	}
-	base := filepath.Join(s.feedDir(entry.FeedID), "weeks", location.CanonicalWeek, entry.EntryKey)
-	indexPath := filepath.Join(base, "index.json")
-	var index EntryIndex
-	if err := readJSON(indexPath, &index); err != nil {
-		return false, false, fmt.Errorf("read entry index: %w", err)
-	}
-	if index.EntryKey != entry.EntryKey || index.CurrentRevision != entry.ContentHash {
-		return false, false, errors.New("entry index does not match the classified revision")
-	}
-
-	recordPath := filepath.Join(base, "classification.json")
-	var existing ClassificationRecord
-	err = readJSON(recordPath, &existing)
-	switch {
-	case errors.Is(err, os.ErrNotExist):
-		newRecord = true
-		changed = true
-	case err != nil:
-		return false, false, fmt.Errorf("read classification: %w", err)
-	case !sameClassification(existing, record):
-		changed = true
-	}
-	if changed {
-		if err := writeJSON(recordPath, record); err != nil {
-			return newRecord, false, err
-		}
-	}
-
-	indexChanged := index.State != record.State ||
-		index.StateRevision != record.EntryRevision ||
-		index.Area != record.Area ||
-		index.AreaRevision != record.EntryRevision
-	if indexChanged {
-		index.State = record.State
-		index.StateRevision = record.EntryRevision
-		index.Area = record.Area
-		index.AreaRevision = record.EntryRevision
-		if err := writeJSON(indexPath, index); err != nil {
-			return newRecord, false, err
-		}
-		changed = true
-	}
-	return newRecord, changed, nil
-}
-
-func sameClassification(left, right ClassificationRecord) bool {
-	left.ClassifiedAt = ""
-	right.ClassifiedAt = ""
 	return left == right
 }
 

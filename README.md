@@ -22,9 +22,6 @@ cp config.example.json config.json
 ./rsscollector archive --config config.json --repository .
 ```
 
-The separate [laya CLI](laya-cli/README.md) is maintained as a nested Go module
-and image so its llama.cpp runtime is never linked into `rsscollector`.
-
 Use `run --feed ID` to collect one configured feed and `run --force` to bypass
 poll and retry schedules. The data directory is protected by an OS process
 lock, and network requests have bounded time, redirects, and response size.
@@ -73,34 +70,13 @@ article URLs, RSS entry ID, entry revision, retrieval time, and text. This
 keeps provider failures and content changes independent from the feed's
 identity and source revision history.
 
-Archive collection can also be given the standalone `laya` executable with
-`--laya <path>`. For every current entry, the classifier stores one of:
+Classification is intentionally not part of this collector. Feed consumers
+such as the `groovy-sky/reviewer` weekly report generator classify the selected
+entries from their archived source text. Archive entries therefore contain only
+collector-owned feed data and never depend on a model being available during a
+poll.
 
-- `Generally Available`
-- `Preview`
-- `Retirement`
-- `Other`
-
-The current state and its `state_revision` are written to the entry's
-`index.json`. The classifier also selects one area from the documented product
-and business taxonomy, writing it as `area` with `area_revision` in the index.
-`classification.json` records the `laya-cli` provider, state, area, classified
-revision, input SHA-256, and classification time. Missing states or areas are
-backfilled even after an HTTP `304 Not Modified`; a changed RSS revision or
-changed provider input is classified again. Invalid laya output or process
-failures are reported explicitly rather than storing an approximate fallback.
-
-The area choices are `Data & Databases`, `AI & Agents`,
-`Networking & Connectivity`, `Serverless`, `Security & Identity`,
-`Integration & APIs`, `Compute & Virtualization`, `Storage & Backup`,
-`Management & Resiliency`, `Containers & Kubernetes`,
-`Sovereignty & Compliance`, `Marketplace & Commercial`,
-`Business Applications`, `Web & App Platform`, `Hybrid & Multicloud`,
-`AI Infrastructure & Compute`, `AI & Agent Engineering`,
-`Sovereignty & Cloud Strategy`, `Corporate & People`,
-`Developer Tools & Data`, and `Other`.
-
-State validators are committed only after the snapshot has been parsed and
+Feed state validators are committed only after the snapshot has been parsed and
 persisted, allowing a pending snapshot to be replayed safely. Pending snapshots
 larger than the configured entry budget are processed in deterministic batches
 across runs without refetching. Existing full entry revisions are compacted
@@ -129,8 +105,7 @@ using stable branches named `rss/<feed-id>` by default:
 ./rsscollector archive \
   --config configs/microsoft-feeds.json \
   --repository . \
-  --remote origin \
-  --laya /path/to/laya
+  --remote origin
 ```
 
 Feed branches contain only that feed's `feeds/<id>/` data. `collector.lock`
@@ -169,17 +144,11 @@ by adding `--dry-run`; `--feed ID` selects one branch and `--force` bypasses
 the normal poll and retry schedules.
 
 `.github/workflows/archive.yml` runs this mode daily at 03:17 UTC. It builds
-the collector, restores or downloads and verifies the Q8 model, and pulls the
-prebuilt `rsscollector-laya` image from GitHub Container Registry. It extracts
-the laya CLI from that image and starts one warm local server for the whole
-collection run, so scheduled collection never builds llama.cpp.
-`.github/workflows/laya-image.yml` rebuilds and publishes that image only when
-`laya-cli/` changes on `main`; it stores both `latest` and commit-SHA tags. The
-archive job can also be started manually, optionally for one feed. A
+the collector and publishes any changed feed branches. The archive job can
+also be started manually, optionally for one feed. A
 workflow concurrency group prevents two archive runs from writing the same
 branches concurrently. Ensure Actions has write permission for the repository
-and read/write package permission for the image workflow before enabling
-scheduled publishing. Authentication values for private feeds must be supplied
+before enabling scheduled publishing. Authentication values for private feeds must be supplied
 through Actions secrets; never place the secret itself in the configuration
 or feed branch.
 

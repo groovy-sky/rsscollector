@@ -5,13 +5,13 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 	"encoding/json"
+	"errors"
 	"os"
 	"path/filepath"
 	"strings"
 	"testing"
 	"time"
 
-	"github.com/groovy-sky/msfeed/internal/classify"
 	"github.com/groovy-sky/msfeed/internal/parse"
 )
 
@@ -59,6 +59,63 @@ func TestLatestSnapshotUsesLastSuccessfulFetch(t *testing.T) {
 	}
 	if metadata.Hash != hashOf(good) {
 		t.Fatalf("selected metadata hash = %s, want %s", metadata.Hash, hashOf(good))
+	}
+}
+
+func TestRemoveLegacyClassifications(t *testing.T) {
+	st := New(t.TempDir())
+	entry := parse.Entry{
+		EntryKey: "entry-key", FeedID: "test", IdentityBasis: "id",
+		Title: "Example", URL: "https://example.com/example",
+	}
+	entry.ContentHash = entry.Record().Hash()
+	if _, _, err := st.SaveEntry(entry, time.Now()); err != nil {
+		t.Fatal(err)
+	}
+	base := entryDirectory(t, st, "test", entry.EntryKey)
+	indexPath := filepath.Join(base, "index.json")
+	var index map[string]json.RawMessage
+	if err := readJSON(indexPath, &index); err != nil {
+		t.Fatal(err)
+	}
+	for field, value := range map[string]string{
+		"state":          "Preview",
+		"state_revision": entry.ContentHash,
+		"area":           "Other",
+		"area_revision":  entry.ContentHash,
+	} {
+		encoded, err := json.Marshal(value)
+		if err != nil {
+			t.Fatal(err)
+		}
+		index[field] = encoded
+	}
+	index["future_field"] = json.RawMessage(`"preserved"`)
+	if err := writeJSON(indexPath, index); err != nil {
+		t.Fatal(err)
+	}
+	classificationPath := filepath.Join(base, "classification.json")
+	if err := os.WriteFile(classificationPath, []byte(`{"state":"Preview"}`), 0o600); err != nil {
+		t.Fatal(err)
+	}
+
+	if err := st.RemoveLegacyClassifications("test"); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := os.Stat(classificationPath); !errors.Is(err, os.ErrNotExist) {
+		t.Fatalf("classification file still exists: %v", err)
+	}
+	index = nil
+	if err := readJSON(indexPath, &index); err != nil {
+		t.Fatal(err)
+	}
+	for _, field := range []string{"state", "state_revision", "area", "area_revision"} {
+		if _, ok := index[field]; ok {
+			t.Fatalf("legacy field %q remains: %s", field, index[field])
+		}
+	}
+	if string(index["future_field"]) != `"preserved"` {
+		t.Fatalf("unrelated field was not preserved: %s", index["future_field"])
 	}
 }
 
@@ -222,93 +279,6 @@ func TestEntriesNeedingEnrichmentUsesCurrentRevisionAndProvider(t *testing.T) {
 		if candidate.EntryKey == feedContentEntry.EntryKey {
 			t.Fatal("entry with feed-supplied content was queued for provider enrichment")
 		}
-	}
-}
-
-func TestClassificationFollowsCurrentEntryRevision(t *testing.T) {
-	st := New(t.TempDir())
-	entry := parse.Entry{
-		EntryKey: "entry-key", FeedID: "test", IdentityBasis: "id",
-		Title: "Public Preview: Example", Summary: "A private preview update.",
-	}
-	entry.ContentHash = entry.Record().Hash()
-	if _, _, err := st.SaveEntry(entry, time.Now()); err != nil {
-		t.Fatal(err)
-	}
-
-	pending, err := st.EntriesNeedingClassification("test", classify.ProviderLaya)
-	if err != nil || len(pending) != 1 {
-		t.Fatalf("pending before classification = %d, error = %v", len(pending), err)
-	}
-	record := ClassificationRecord{
-		EntryKey: entry.EntryKey, EntryRevision: entry.ContentHash,
-		Provider: classify.ProviderLaya, State: classify.StatePreview,
-		Area:         classify.AreaAIAndAgents,
-		InputSHA256:  classify.InputHash(classify.Input(entry)),
-		ClassifiedAt: "2026-11-27T10:00:00Z",
-	}
-	if newRecord, changed, err := st.SaveClassification(entry, record); err != nil ||
-		!newRecord || !changed {
-		t.Fatalf("first save: new=%t changed=%t error=%v", newRecord, changed, err)
-	}
-	pending, err = st.EntriesNeedingClassification("test", classify.ProviderLaya)
-	if err != nil || len(pending) != 0 {
-		t.Fatalf("pending after classification = %d, error = %v", len(pending), err)
-	}
-
-	base := entryDirectory(t, st, "test", entry.EntryKey)
-	var index EntryIndex
-	if err := readJSON(filepath.Join(base, "index.json"), &index); err != nil {
-		t.Fatal(err)
-	}
-	if index.State != classify.StatePreview || index.StateRevision != entry.ContentHash ||
-		index.Area != classify.AreaAIAndAgents || index.AreaRevision != entry.ContentHash {
-		t.Fatalf("entry state = %+v", index)
-	}
-	var stored ClassificationRecord
-	if err := readJSON(filepath.Join(base, "classification.json"), &stored); err != nil {
-		t.Fatal(err)
-	}
-	if stored.State != classify.StatePreview || stored.Area != classify.AreaAIAndAgents ||
-		stored.Provider != classify.ProviderLaya {
-		t.Fatalf("classification = %+v", stored)
-	}
-
-	stored.Area = ""
-	if err := writeJSON(filepath.Join(base, "classification.json"), stored); err != nil {
-		t.Fatal(err)
-	}
-	index.Area = ""
-	index.AreaRevision = ""
-	if err := writeJSON(filepath.Join(base, "index.json"), index); err != nil {
-		t.Fatal(err)
-	}
-	pending, err = st.EntriesNeedingClassification("test", classify.ProviderLaya)
-	if err != nil || len(pending) != 1 {
-		t.Fatalf("state-only classification was not queued for area backfill = %d, error = %v", len(pending), err)
-	}
-	record.Area = classify.AreaAIAndAgents
-	if newRecord, changed, err := st.SaveClassification(entry, record); err != nil ||
-		newRecord || !changed {
-		t.Fatalf("area backfill: new=%t changed=%t error=%v", newRecord, changed, err)
-	}
-
-	entry.Title = "Generally Available: Example"
-	entry.ContentHash = entry.Record().Hash()
-	if _, changed, err := st.SaveEntry(entry, time.Now()); err != nil || !changed {
-		t.Fatalf("save revised entry: changed=%t error=%v", changed, err)
-	}
-	index = EntryIndex{}
-	if err := readJSON(filepath.Join(base, "index.json"), &index); err != nil {
-		t.Fatal(err)
-	}
-	if index.State != "" || index.StateRevision != "" ||
-		index.Area != "" || index.AreaRevision != "" {
-		t.Fatalf("revised entry retained stale classification: %+v", index)
-	}
-	pending, err = st.EntriesNeedingClassification("test", classify.ProviderLaya)
-	if err != nil || len(pending) != 1 {
-		t.Fatalf("pending after source revision = %d, error = %v", len(pending), err)
 	}
 }
 
