@@ -1,17 +1,13 @@
 {
-  "schema_version": 1,
-  "entry_key": "a0188ff6b6a7f40c371955896d81cd35b6b9d6ca452c101f27be8018c6832ab9",
-  "identity_basis": "id",
-  "identity": "https://blogs.microsoft.com/?p=52563217",
-  "source_id": "https://blogs.microsoft.com/?p=52563217",
-  "url": "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/",
-  "has_feed_content": true,
   "canonical_week": "2026-W44",
   "current_revision": "e08bd759651489177ef66b452c8ff842e54604bed6cd1b1f8f97e9374800229b",
-  "state": "Generally Available",
-  "state_revision": "e08bd759651489177ef66b452c8ff842e54604bed6cd1b1f8f97e9374800229b",
-  "area": "Corporate \u0026 People",
-  "area_revision": "e08bd759651489177ef66b452c8ff842e54604bed6cd1b1f8f97e9374800229b",
+  "entry_key": "a0188ff6b6a7f40c371955896d81cd35b6b9d6ca452c101f27be8018c6832ab9",
   "first_seen": "2026-11-22T06:51:17Z",
-  "last_seen": "2026-11-22T21:15:52Z"
+  "has_feed_content": true,
+  "identity": "https://blogs.microsoft.com/?p=52563217",
+  "identity_basis": "id",
+  "last_seen": "2026-11-22T21:15:52Z",
+  "schema_version": 1,
+  "source_id": "https://blogs.microsoft.com/?p=52563217",
+  "url": "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/"
 }
