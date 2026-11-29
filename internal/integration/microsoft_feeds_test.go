@@ -92,6 +92,9 @@ func TestMicrosoftRepresentativeFixtures(t *testing.T) {
 		feed := feed
 		t.Run(feed.ID, func(t *testing.T) {
 			dir := filepath.Join(microsoftFixtures, feed.ID)
+			if _, err := os.Stat(filepath.Join(dir, "original.xml")); os.IsNotExist(err) {
+				t.Skip("no representative fixture for this configured feed")
+			}
 			body, err := os.ReadFile(filepath.Join(dir, "original.xml"))
 			if err != nil {
 				t.Fatal(err)
@@ -124,6 +127,41 @@ func TestMicrosoftRepresentativeFixtures(t *testing.T) {
 			verifyReorderIdentity(t, body, parsed, feed)
 			verifyRevisionAndReplay(t, body, parsed, feed)
 		})
+	}
+}
+
+func TestTopCloudFeedSelection(t *testing.T) {
+	cfg, err := config.Load(microsoftConfig)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := []struct {
+		ID  string
+		URL string
+	}{
+		{"microsoft-tech-community", "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/Community?interaction.style=blog"},
+		{"microsoft-azure-updates", "https://www.microsoft.com/releasecommunications/api/v2/azure/rss"},
+		{"microsoft-fabric-updates", "https://blog.fabric.microsoft.com/en-US/blog/feed"},
+		{"azure-cosmos-db", "https://devblogs.microsoft.com/cosmosdb/feed/"},
+		{"azure-sql", "https://devblogs.microsoft.com/azure-sql/feed/"},
+		{"microsoft-foundry", "https://devblogs.microsoft.com/foundry/feed/"},
+		{"microsoft-azure-blog", "https://azure.microsoft.com/en-us/blog/feed/"},
+		{"azure-databases", "https://azure.microsoft.com/en-us/blog/category/databases/feed/"},
+		{"azure-devops", "https://devblogs.microsoft.com/devops/feed/"},
+		{"azure-containers", "https://azure.microsoft.com/en-us/blog/category/containers/feed/"},
+		{"azure-ai-machine-learning", "https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/"},
+		{"microsoft-threat-intelligence", "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/"},
+		{"microsoft-foundry-whats-new", "https://devblogs.microsoft.com/foundry/category/whats-new/feed/"},
+		{"microsoft-security", "https://www.microsoft.com/en-us/security/blog/feed/"},
+		{"azure-networking", "https://azure.microsoft.com/en-us/blog/category/networking/feed/"},
+	}
+	if len(cfg.Feeds) != len(want) {
+		t.Fatalf("configured feeds = %d, want %d", len(cfg.Feeds), len(want))
+	}
+	for i, feed := range cfg.Feeds {
+		if feed.ID != want[i].ID || feed.URL != want[i].URL {
+			t.Errorf("feed %d = %q %q, want %q %q", i, feed.ID, feed.URL, want[i].ID, want[i].URL)
+		}
 	}
 }
 

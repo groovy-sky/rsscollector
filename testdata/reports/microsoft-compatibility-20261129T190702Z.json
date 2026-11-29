@@ -1,0 +1,91 @@
+[
+  {
+    "feed_id": "microsoft-blogs",
+    "requested_url": "https://blogs.microsoft.com/?feed=rss2",
+    "effective_url": "https://blogs.microsoft.com/feed/",
+    "checked_at": "2026-11-29T19:06:44Z",
+    "transport_result": "PASS",
+    "tls_result": "PASS",
+    "http_status": 200,
+    "redirect_chain": [
+      "https://blogs.microsoft.com/feed/"
+    ],
+    "snapshot_sha256": "ee27a265c68671d21709928b47884d23fc9e7c945cf4fb9d3d81e6c302a102a3",
+    "parse_result": "PASS",
+    "detected_format": "rss",
+    "entry_count": 10,
+    "normalization_result": "PASS",
+    "entry_checks": "PASS",
+    "idempotency_result": "PASS",
+    "conditional_fetch_result": "PASS",
+    "warnings": [],
+    "overall": "PASS"
+  },
+  {
+    "feed_id": "microsoft-azure-updates",
+    "requested_url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
+    "effective_url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
+    "checked_at": "2026-11-29T19:06:46Z",
+    "transport_result": "PASS",
+    "tls_result": "PASS",
+    "http_status": 200,
+    "snapshot_sha256": "072cf7c5cd442ec6001fa38104a42e6bd5190f9c7af944263323d7137dbc7a4c",
+    "parse_result": "PASS",
+    "detected_format": "rss",
+    "entry_count": 200,
+    "normalization_result": "PASS",
+    "entry_checks": "PASS",
+    "idempotency_result": "PASS",
+    "conditional_fetch_result": "NOT_EXERCISED",
+    "warnings": [
+      "no validators were supplied by the feed"
+    ],
+    "overall": "PASS"
+  },
+  {
+    "feed_id": "microsoft-devblogs",
+    "requested_url": "https://devblogs.microsoft.com/feed",
+    "effective_url": "https://devblogs.microsoft.com/feed/",
+    "checked_at": "2026-11-29T19:06:59Z",
+    "transport_result": "PASS",
+    "tls_result": "PASS",
+    "http_status": 200,
+    "redirect_chain": [
+      "https://devblogs.microsoft.com/feed/"
+    ],
+    "snapshot_sha256": "e56f5096e7f42d3d1b88f112ead916246c93ff3f4c716533c0266fc2b80cbb6b",
+    "parse_result": "PASS",
+    "detected_format": "rss",
+    "entry_count": 10,
+    "normalization_result": "PASS",
+    "entry_checks": "PASS",
+    "idempotency_result": "PASS",
+    "conditional_fetch_result": "PASS",
+    "warnings": [],
+    "overall": "PASS"
+  },
+  {
+    "feed_id": "microsoft-azure-infrastructure-blog",
+    "requested_url": "https://aka.ms/MTC/RSS-Board-Footer?board.id=AzureInfrastructureBlog",
+    "effective_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureInfrastructureBlog",
+    "checked_at": "2026-11-29T19:07:00Z",
+    "transport_result": "PASS",
+    "tls_result": "PASS",
+    "http_status": 200,
+    "redirect_chain": [
+      "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureInfrastructureBlog"
+    ],
+    "snapshot_sha256": "f1d7c5bd35c7e5fc64983369365be5c239291a30bad2d634b4fc7777d8138ca2",
+    "parse_result": "PASS",
+    "detected_format": "rss",
+    "entry_count": 20,
+    "normalization_result": "PASS",
+    "entry_checks": "PASS",
+    "idempotency_result": "PASS",
+    "conditional_fetch_result": "NOT_EXERCISED",
+    "warnings": [
+      "no validators were supplied by the feed"
+    ],
+    "overall": "PASS"
+  }
+]

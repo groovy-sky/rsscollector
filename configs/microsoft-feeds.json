@@ -2,12 +2,12 @@
   "schema_version": 1,
   "data_dir": "./data/microsoft",
   "max_run_seconds": 1200,
-  "max_feeds_per_run": 4,
+  "max_feeds_per_run": 15,
   "http": {
     "timeout_seconds": 30,
     "max_body_bytes": 8388608,
     "max_redirects": 5,
-    "max_requests_per_run": 12,
+    "max_requests_per_run": 45,
     "public_dns_fallback": true,
     "user_agent": "rsscollector/1.0 (+https://github.com/groovy-sky/msfeed)"
   },
@@ -23,8 +23,8 @@
   },
   "feeds": [
     {
-      "id": "microsoft-blogs",
-      "url": "https://blogs.microsoft.com/?feed=rss2",
+      "id": "microsoft-tech-community",
+      "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/Community?interaction.style=blog",
       "enabled": true
     },
     {
@@ -41,13 +41,68 @@
       }
     },
     {
-      "id": "microsoft-devblogs",
-      "url": "https://devblogs.microsoft.com/feed",
+      "id": "microsoft-fabric-updates",
+      "url": "https://blog.fabric.microsoft.com/en-US/blog/feed",
       "enabled": true
     },
     {
-      "id": "microsoft-azure-infrastructure-blog",
-      "url": "https://aka.ms/MTC/RSS-Board-Footer?board.id=AzureInfrastructureBlog",
+      "id": "azure-cosmos-db",
+      "url": "https://devblogs.microsoft.com/cosmosdb/feed/",
+      "enabled": true
+    },
+    {
+      "id": "azure-sql",
+      "url": "https://devblogs.microsoft.com/azure-sql/feed/",
+      "enabled": true
+    },
+    {
+      "id": "microsoft-foundry",
+      "url": "https://devblogs.microsoft.com/foundry/feed/",
+      "enabled": true
+    },
+    {
+      "id": "microsoft-azure-blog",
+      "url": "https://azure.microsoft.com/en-us/blog/feed/",
+      "enabled": true
+    },
+    {
+      "id": "azure-databases",
+      "url": "https://azure.microsoft.com/en-us/blog/category/databases/feed/",
+      "enabled": true
+    },
+    {
+      "id": "azure-devops",
+      "url": "https://devblogs.microsoft.com/devops/feed/",
+      "enabled": true
+    },
+    {
+      "id": "azure-containers",
+      "url": "https://azure.microsoft.com/en-us/blog/category/containers/feed/",
+      "enabled": true
+    },
+    {
+      "id": "azure-ai-machine-learning",
+      "url": "https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/",
+      "enabled": true
+    },
+    {
+      "id": "microsoft-threat-intelligence",
+      "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
+      "enabled": true
+    },
+    {
+      "id": "microsoft-foundry-whats-new",
+      "url": "https://devblogs.microsoft.com/foundry/category/whats-new/feed/",
+      "enabled": true
+    },
+    {
+      "id": "microsoft-security",
+      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "enabled": true
+    },
+    {
+      "id": "azure-networking",
+      "url": "https://azure.microsoft.com/en-us/blog/category/networking/feed/",
       "enabled": true
     }
   ]

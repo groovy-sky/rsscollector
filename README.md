@@ -119,16 +119,26 @@ The Microsoft configuration publishes these isolated archives:
 
 | Branch | RSS URL |
 | --- | --- |
-| `rss/microsoft-blogs` | https://blogs.microsoft.com/?feed=rss2 |
+| `rss/microsoft-tech-community` | https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/Community?interaction.style=blog |
 | `rss/microsoft-azure-updates` | https://www.microsoft.com/releasecommunications/api/v2/azure/rss |
-| `rss/microsoft-devblogs` | https://devblogs.microsoft.com/feed |
-| `rss/microsoft-azure-infrastructure-blog` | https://aka.ms/MTC/RSS-Board-Footer?board.id=AzureInfrastructureBlog |
+| `rss/microsoft-fabric-updates` | https://blog.fabric.microsoft.com/en-US/blog/feed |
+| `rss/azure-cosmos-db` | https://devblogs.microsoft.com/cosmosdb/feed/ |
+| `rss/azure-sql` | https://devblogs.microsoft.com/azure-sql/feed/ |
+| `rss/microsoft-foundry` | https://devblogs.microsoft.com/foundry/feed/ |
+| `rss/microsoft-azure-blog` | https://azure.microsoft.com/en-us/blog/feed/ |
+| `rss/azure-databases` | https://azure.microsoft.com/en-us/blog/category/databases/feed/ |
+| `rss/azure-devops` | https://devblogs.microsoft.com/devops/feed/ |
+| `rss/azure-containers` | https://azure.microsoft.com/en-us/blog/category/containers/feed/ |
+| `rss/azure-ai-machine-learning` | https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/ |
+| `rss/microsoft-threat-intelligence` | https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/ |
+| `rss/microsoft-foundry-whats-new` | https://devblogs.microsoft.com/foundry/category/whats-new/feed/ |
+| `rss/microsoft-security` | https://www.microsoft.com/en-us/security/blog/feed/ |
+| `rss/azure-networking` | https://azure.microsoft.com/en-us/blog/category/networking/feed/ |
 
-All four archives retain complete text supplied by their feeds. The Azure
-Updates archive also enriches source-truncated descriptions from Microsoft's
-Release Communications JSON API; no arbitrary linked page is fetched. The
-Azure Infrastructure Blog feed is resolved through its Microsoft short URL and
-stores the full HTML supplied in each RSS description as plain text.
+The top 15 archives retain complete text supplied by their feeds where the
+publisher provides it. The Azure Updates archive also enriches
+source-truncated descriptions from Microsoft's Release Communications JSON
+API; no arbitrary linked page is fetched.
 
 The archive path is deliberately batched:
 
@@ -220,11 +230,13 @@ change TLS verification or the public-destination policy.
 
 ## Microsoft compatibility suite
 
-`configs/microsoft-feeds.json` contains the four actively archived Microsoft
+`configs/microsoft-feeds.json` contains the 15 actively archived Microsoft
 targets. Normal tests use reviewed, synthetic representative fixtures in
-`testdata/feeds/microsoft/` so CI never depends on the network or redistributes
-current article content. Their capture records explicitly remain `UNVERIFIED`
-until the endpoints are checked live.
+`testdata/feeds/microsoft/` for feeds that have them, so CI never depends on
+the network or redistributes current article content. Newly added top-ranked
+feeds are covered through the opt-in live suite until representative fixtures
+are added. Fixture capture records explicitly remain `UNVERIFIED` until the
+endpoints are checked live.
 
 Run the opt-in live suite sequentially with:
 

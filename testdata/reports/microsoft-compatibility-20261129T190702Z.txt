@@ -1,0 +1,6 @@
+Microsoft feed compatibility
+feed_id	overall	transport	tls	parse	idempotency	conditional	failure
+microsoft-blogs	PASS	PASS	PASS	PASS	PASS	PASS
+microsoft-azure-updates	PASS	PASS	PASS	PASS	PASS	NOT_EXERCISED
+microsoft-devblogs	PASS	PASS	PASS	PASS	PASS	PASS
+microsoft-azure-infrastructure-blog	PASS	PASS	PASS	PASS	PASS	NOT_EXERCISED
