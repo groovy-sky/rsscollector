@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "1d61dab4270996983b9a99e0d45ea2aebf1d690387b211b0e435ea1f65050243",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151199",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151199",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W48",
+  "current_revision": "8f78aab67d9275b3af521a8be3cc6cb21abb0310e7b1450c94f756213f35863e",
+  "first_seen": "2026-11-30T03:28:46Z",
+  "last_seen": "2026-11-30T03:28:46Z"
+}
