@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "886a5e9406ac52ffa7cf23a0453246c5543eb09057447d7c2fd6f7b7316860f3",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/cosmosdb/?p=13354",
+  "source_id": "https://devblogs.microsoft.com/cosmosdb/?p=13354",
+  "url": "https://devblogs.microsoft.com/cosmosdb/new-ransomware-recovery-guidance-for-azure-cosmos-db/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W49",
+  "current_revision": "1bc5f628c5d2ec23d67df3c8699683a68d33d3ef957fa1165f0fde2b66a38c0e",
+  "first_seen": "2026-12-01T03:36:07Z",
+  "last_seen": "2026-12-01T03:36:07Z"
+}

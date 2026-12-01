@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "azure-cosmos-db",
+  "hash": "63f6b8c295c3d9f101a72a19494e78f44cf68b4c78ca0fdd0cd4c0a050af57bd",
+  "bytes": 41562,
+  "requested_url": "https://devblogs.microsoft.com/cosmosdb/feed/",
+  "effective_url": "https://devblogs.microsoft.com/cosmosdb/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "W/\"cd2dca565901f5afe3386bab85199f47\"",
+  "last_modified": "Mon, 30 Nov 2026 23:06:12 GMT",
+  "retrieved_at": "2026-12-01T03:36:07Z"
+}
