@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "4c3c6bb562bee2d4763cf3aafdaabe5428dea0ee693ec7c9c72d62fbe002f9bd",
+  "entry_revision": "b49ec151c1d22050225a039ade166b99e234c3c007a1c6e2f7f8b4bd1a3ca148",
+  "provider": "odata",
+  "source_id": "579004",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=579004",
+  "content_type": "text/plain",
+  "content": "The new query performance dashboard, now in public preview in the MSSQL extension for VS Code, leverages Query Store to surface performance insights, analyze trends, investigate execution plans, and optimize queries with GitHub Copilot. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

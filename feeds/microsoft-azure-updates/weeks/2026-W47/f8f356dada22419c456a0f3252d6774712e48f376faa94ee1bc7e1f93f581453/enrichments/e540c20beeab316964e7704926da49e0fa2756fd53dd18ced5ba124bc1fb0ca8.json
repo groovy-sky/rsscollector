@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "f8f356dada22419c456a0f3252d6774712e48f376faa94ee1bc7e1f93f581453",
+  "entry_revision": "65519fbb47503f492a3bfc81e166958613668a0faff913f7d0b74e84746cbd28",
+  "provider": "odata",
+  "source_id": "579607",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=579607",
+  "content_type": "text/plain",
+  "content": "Azure Database Migration Service now supports offline data migrations from Oracle to Azure Database for PostgreSQL servers. You can configure source and target connections, select the schemas to migrate, start the data transfer, and track migration status through a single experience instead of building and managing custom data-movement processes. After converting your Oracle schema with your preferred schema-conversion tools, you can use Azure Database Migration Service to transfer your data to Azure Database for PostgreSQL Flexible Server. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

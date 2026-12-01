@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "fac4a2ccb3c28c727d761eb52169841e8ccdd15412fe43e9ab3e01c6598488d4",
+  "entry_revision": "322a27f0a5c3b416ba6ca6295dadf01adc6472958c5e8c4cf75b1a25cf884181",
+  "provider": "odata",
+  "source_id": "582067",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=582067",
+  "content_type": "text/plain",
+  "content": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password authentication method (removed in 8.4), and cipher settings 8.4 no longer accepts. Each finding comes with a clear severity and a recommended fix. This lowers the rate of failed upgrades and unplanned downtime, and makes it easier for you to move off 8.0 before 8.0 extended support billing starts on 1 February 2027. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

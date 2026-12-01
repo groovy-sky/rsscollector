@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "e536586d2508a6fcb020c3ce6a00486a6163acfe0015f7057f950ff4ada13ac5",
+  "entry_revision": "11e123419918e29b0d0e72aa02935974264c860b5f132a3fc5bacf1a3508b90e",
+  "provider": "odata",
+  "source_id": "581125",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=581125",
+  "content_type": "text/plain",
+  "content": "Regulated customers running AKS Confidential VM node pools protect workloads in memory today, but the OS disk isn't encrypted at rest, so they have to close the data-at-rest gap outside the platform. In Preview, Ubuntu 26.04 Confidential VM node pools enable OS Disk Encryption by default on both Intel TDX and AMD SEV-SNP SKUs, so the OS disk is protected with a CVM-bound key from first boot. Confidential workloads get end-to-end confidentiality (memory and OS disk) without new configuration, new API surface, or changes to existing tooling. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

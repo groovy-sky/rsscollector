@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "8f4c3050f3f53bcaadc041ccf2cf3ce89529c1e878d55106e0ef8ad2b37028f2",
+  "entry_revision": "14655b5c75e67e64d2e445573450eff3a8b3af19aa508eff83431e974811f5c7",
+  "provider": "odata",
+  "source_id": "581478",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=581478",
+  "content_type": "text/plain",
+  "content": "Foundry Toolkit for Visual Studio Code now deploys hosted agents from prebuilt images in customer-managed container registries, including registries other than Azure Container Registry. Choose the matching registry connection in your Foundry project; the Toolkit retains that configuration for redeployment. This lets you reuse approved registries and existing image-build pipelines without copying images into a new Azure Container Registry or rebuilding locally. Registry authentication stays in the configured service connection. Existing Azure Container Registry, source-build, and ZIP deployment paths remain available. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

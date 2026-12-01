@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "7e3d63cd78e99bc763a1b406c7c0675648a4d8259c57489da668233b189d6206",
+  "entry_revision": "a2fc186ada1243d68ebee664a6ec4b684c965a30424e8de2f739c7f67c3bfb90",
+  "provider": "odata",
+  "source_id": "582247",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=582247",
+  "content_type": "text/plain",
+  "content": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your existing IPv4 endpoints don't change. IPv6 support is available in public preview for Azure Blob, Azure Files, Azure Table, and Azure Queue when you use the REST APIs or Azure Storage SDKs. There's no cost to enable IPv6 support. Standard transaction costs apply for your storage account type. Learn more: Blog Documentation",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

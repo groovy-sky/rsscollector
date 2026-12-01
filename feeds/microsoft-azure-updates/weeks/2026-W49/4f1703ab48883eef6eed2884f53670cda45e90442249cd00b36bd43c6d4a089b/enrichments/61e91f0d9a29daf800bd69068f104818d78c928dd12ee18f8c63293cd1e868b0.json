@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "4f1703ab48883eef6eed2884f53670cda45e90442249cd00b36bd43c6d4a089b",
+  "entry_revision": "20cc3d3f8d2e88a86165d4a1b7d27b283e45bc4c621c4b93d755630d59b38a26",
+  "provider": "odata",
+  "source_id": "582185",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=582185",
+  "content_type": "text/plain",
+  "content": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

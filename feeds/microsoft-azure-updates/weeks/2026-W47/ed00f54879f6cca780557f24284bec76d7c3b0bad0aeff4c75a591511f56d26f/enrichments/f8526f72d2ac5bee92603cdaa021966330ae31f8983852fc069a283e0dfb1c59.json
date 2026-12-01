@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "ed00f54879f6cca780557f24284bec76d7c3b0bad0aeff4c75a591511f56d26f",
+  "entry_revision": "0fa337c40022736c8f4af1bb74619a01e5d635d8438f37b490cde4d6586b4adf",
+  "provider": "odata",
+  "source_id": "580758",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=580758",
+  "content_type": "text/plain",
+  "content": "Azure SRE Agent now supports the open Agent-to-Agent (A2A) protocol in public preview. SRE agents can hand tasks to other agents and accept tasks from them while each agent retains its own team’s permissions. For example, an application team’s agent investigating a latency spike can ask a database team’s agent to check query performance and bring the findings back into the same investigation. Administrators determine which agents an SRE agent can call, approve incoming callers in the same Microsoft Entra tenant, and select which custom agent handles their requests. Connections use managed identity and do not give remote agents direct access to the caller’s tools or permissions. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

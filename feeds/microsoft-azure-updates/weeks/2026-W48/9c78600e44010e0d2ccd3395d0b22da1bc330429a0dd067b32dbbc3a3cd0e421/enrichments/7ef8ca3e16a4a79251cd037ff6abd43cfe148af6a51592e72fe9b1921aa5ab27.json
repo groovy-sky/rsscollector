@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "9c78600e44010e0d2ccd3395d0b22da1bc330429a0dd067b32dbbc3a3cd0e421",
+  "entry_revision": "6dbab03f33eb5045105cda7a0926072937d59dd9d309f73e27a2d4c13dae7a42",
+  "provider": "odata",
+  "source_id": "581343",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=581343",
+  "content_type": "text/plain",
+  "content": "Foundry IQ can use an iterative retrieval model to break complex questions into focused searches. The model reviews search results and searches again when needed, within a configured budget, then passes the retrieved evidence to the model that answers the question. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

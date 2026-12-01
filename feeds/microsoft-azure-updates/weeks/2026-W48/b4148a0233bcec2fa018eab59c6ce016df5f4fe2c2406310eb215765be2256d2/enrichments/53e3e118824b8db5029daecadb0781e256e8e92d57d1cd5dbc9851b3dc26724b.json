@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "b4148a0233bcec2fa018eab59c6ce016df5f4fe2c2406310eb215765be2256d2",
+  "entry_revision": "d2295f81163de0840e2a84004df26896ef573a0067f27efa2a4d9f1f39138c09",
+  "provider": "odata",
+  "source_id": "581318",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=581318",
+  "content_type": "text/plain",
+  "content": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON. You can start without Python, a language SDK, or an initialized azd project. The prebuilt-layout analyzer extracts text and layout without language or embedding model deployments. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}

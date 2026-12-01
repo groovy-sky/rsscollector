@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "219779a8a186a08aebacb8e8f504eb4f72c6966646750bff2c7a7d77f8d84196",
+  "entry_revision": "ad57fbc7837761fa3088155eefa366d0f4358f5e60f751f192e18526f1d40a81",
+  "provider": "odata",
+  "source_id": "582195",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=582195",
+  "content_type": "text/plain",
+  "content": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios. Learn more.",
+  "retrieved_at": "2026-12-01T14:49:13Z"
+}
