@@ -3,6 +3,7 @@ package parse
 import (
 	"bytes"
 	"fmt"
+	"slices"
 	"strings"
 	"testing"
 	"time"
@@ -80,6 +81,7 @@ func TestRecordUsesCompactUnixTimestampAndPlainSummary(t *testing.T) {
 	body := `<?xml version="1.0"?><rss version="2.0"><channel><title>News</title>` +
 		`<item><guid>compact</guid><title>Compact item</title>` +
 		`<link>/compact</link><pubDate>Thu, 12 Nov 2026 16:00:02 +0000</pubDate>` +
+		`<category>AI</category><category>Azure Machine Learning</category>` +
 		`<description><![CDATA[<p>First <strong>important</strong> update.</p>` +
 		`<p>The post Compact item appeared first on Microsoft.</p>]]></description></item>` +
 		`</channel></rss>`
@@ -91,11 +93,21 @@ func TestRecordUsesCompactUnixTimestampAndPlainSummary(t *testing.T) {
 	if record.URL != "https://example.com/compact" ||
 		record.Title != "Compact item" ||
 		record.PublishedAt != 1794499202 ||
-		record.Summary != "First important update. The post Compact item appeared first on Microsoft." {
+		record.Summary != "First important update. The post Compact item appeared first on Microsoft." ||
+		!slices.Equal(record.Categories, []string{"AI", "Azure Machine Learning"}) {
 		t.Fatalf("record = %#v", record)
 	}
+
 	if record.Hash() != parsed.Entries[0].ContentHash {
 		t.Fatalf("record hash = %s, content hash = %s", record.Hash(), parsed.Entries[0].ContentHash)
+	}
+}
+
+func TestRecordHashIncludesCategories(t *testing.T) {
+	first := (Entry{Title: "Same entry", Categories: []string{"AI"}}).Record()
+	second := (Entry{Title: "Same entry", Categories: []string{"Azure"}}).Record()
+	if first.Hash() == second.Hash() {
+		t.Fatal("category changes must create a new revision hash")
 	}
 }
 

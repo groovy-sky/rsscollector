@@ -132,6 +132,7 @@ func TestSaveEntryStoresOnlyCompactRecord(t *testing.T) {
 		PublishedAt:   "2026-11-12T16:00:02Z",
 		Summary:       "<p>Important <strong>summary</strong>.</p>",
 		Content:       "<p>" + body + "</p>",
+		Categories:    []string{"AI", "Azure"},
 		Provenance: parse.Provenance{
 			SourceURL: "https://example.com/feed",
 		},
@@ -152,10 +153,10 @@ func TestSaveEntryStoresOnlyCompactRecord(t *testing.T) {
 	if err := json.Unmarshal(data, &decoded); err != nil {
 		t.Fatal(err)
 	}
-	if len(decoded) != 5 {
+	if len(decoded) != 6 {
 		t.Fatalf("compact revision has %d fields: %s", len(decoded), data)
 	}
-	for _, field := range []string{"url", "title", "published_at", "summary", "content"} {
+	for _, field := range []string{"url", "title", "published_at", "summary", "content", "categories"} {
 		if _, ok := decoded[field]; !ok {
 			t.Fatalf("compact revision is missing %q: %s", field, data)
 		}
@@ -164,6 +165,10 @@ func TestSaveEntryStoresOnlyCompactRecord(t *testing.T) {
 		decoded["summary"] != "Important summary." ||
 		decoded["content"] != body {
 		t.Fatalf("compact revision = %s", data)
+	}
+	categories, ok := decoded["categories"].([]any)
+	if !ok || len(categories) != 2 || categories[0] != "AI" || categories[1] != "Azure" {
+		t.Fatalf("compact categories = %#v", decoded["categories"])
 	}
 }
 
@@ -344,7 +349,7 @@ func TestUpgradeEntryStorageCompactsLegacyRevisions(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if stored != record {
+	if !stored.Equal(record) {
 		t.Fatalf("stored record = %#v, want %#v", stored, record)
 	}
 	if stored.Summary != "Legacy summary." || stored.Content != "Complete legacy body." {

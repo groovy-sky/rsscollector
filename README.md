@@ -45,7 +45,8 @@ A revision can contain:
   "title": "Original update title",
   "published_at": 1794499202,
   "summary": "The description supplied by the feed.",
-  "content": "The full article text supplied by the feed, when different from the summary."
+  "content": "The full article text supplied by the feed, when different from the summary.",
+  "categories": ["AI", "Azure"]
 }
 ```
 
@@ -54,8 +55,11 @@ valid published date exists, or `0` when the feed has neither. Text in `summary`
 and `content` is converted to plain text without truncation. If the feed only
 provides article text, it goes in `summary`; `content` is only written when it
 adds distinct text. The collector does not fetch linked articles when a feed
-only supplies an excerpt. Original HTML, provider extensions, and provenance
-remain in the snapshot and snapshot-metadata directories.
+only supplies an excerpt. RSS categories and Atom category terms are stored in
+`categories` in lexicographic order; tags are the same category vocabulary and
+do not create a separate field. Sorting keeps incidental feed ordering from
+creating revisions. Original HTML, provider extensions, and provenance remain
+in the snapshot and snapshot-metadata directories.
 
 Feeds may optionally declare an OData content source to recover text that the
 RSS payload truncates. When the feed does not supply a separate body, the

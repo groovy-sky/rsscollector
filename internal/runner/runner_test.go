@@ -9,6 +9,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"sync"
 	"sync/atomic"
@@ -372,6 +373,7 @@ func TestRunReplaysLatestSnapshotForFullTextUpgrade(t *testing.T) {
 	body := []byte(`<?xml version="1.0"?><rss version="2.0"
 		xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Upgrade</title>
 		<item><guid>stable</guid><title>Upgrade entry</title><link>/upgrade</link>
+		<category>AI</category><category>Azure</category>
 		<description><![CDATA[<p>` + longSummary + `</p>]]></description>
 		<content:encoded><![CDATA[<p>` + longContent + `</p>]]></content:encoded>
 		</item></channel></rss>`)
@@ -438,7 +440,8 @@ func TestRunReplaysLatestSnapshotForFullTextUpgrade(t *testing.T) {
 	), &record); err != nil {
 		t.Fatal(err)
 	}
-	if record.Summary != longSummary || record.Content != longContent {
+	if record.Summary != longSummary || record.Content != longContent ||
+		!slices.Equal(record.Categories, []string{"AI", "Azure"}) {
 		t.Fatalf("migrated record = %+v", record)
 	}
 }

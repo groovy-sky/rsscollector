@@ -9,6 +9,7 @@ import (
 	"fmt"
 	"io"
 	"net/url"
+	"slices"
 	"sort"
 	"strings"
 	"time"
@@ -68,12 +69,13 @@ type Entry struct {
 }
 
 type Record struct {
-	URL                   string `json:"url"`
-	Title                 string `json:"title"`
-	PublishedAt           int64  `json:"published_at"`
-	Summary               string `json:"summary"`
-	Content               string `json:"content,omitempty"`
-	ContentFromEnrichment bool   `json:"content_from_enrichment,omitempty"`
+	URL                   string   `json:"url"`
+	Title                 string   `json:"title"`
+	PublishedAt           int64    `json:"published_at"`
+	Summary               string   `json:"summary"`
+	Content               string   `json:"content,omitempty"`
+	Categories            []string `json:"categories,omitempty"`
+	ContentFromEnrichment bool     `json:"content_from_enrichment,omitempty"`
 }
 
 type Feed struct {
@@ -219,6 +221,7 @@ func (entry Entry) Record() Record {
 		PublishedAt: entry.recordPublishedAt(),
 		Summary:     summary,
 		Content:     content,
+		Categories:  sortedStrings(entry.Categories),
 	}
 }
 
@@ -228,6 +231,17 @@ func (record Record) SourceRecord() Record {
 		record.ContentFromEnrichment = false
 	}
 	return record
+}
+
+func (record Record) Equal(other Record) bool {
+	left := record.SourceRecord()
+	right := other.SourceRecord()
+	return left.URL == right.URL &&
+		left.Title == right.Title &&
+		left.PublishedAt == right.PublishedAt &&
+		left.Summary == right.Summary &&
+		left.Content == right.Content &&
+		slices.Equal(left.Categories, right.Categories)
 }
 
 func (record Record) Hash() string {
