@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "14d4bc06e6f0c535c8a36f9a827566f2e3a8c1ab1ee0b5008c57fdf209fac8bd",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=7918",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=7918",
+  "url": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W49",
+  "current_revision": "1b95f23a8196e1ee9cc11093b3674808c6f6c7c491bf6a43f99456601137b9cc",
+  "first_seen": "2026-12-01T03:36:07Z",
+  "last_seen": "2026-12-01T03:36:07Z"
+}
