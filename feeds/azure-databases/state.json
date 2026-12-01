@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "entry_storage_version": 4,
+  "entry_storage_version": 5,
   "etag": "\"b14ca24d9a6d9352427c98249ab0a35b-gzip\"",
   "last_modified": "Mon, 23 Nov 2026 16:43:43 GMT",
   "effective_url": "https://azure.microsoft.com/en-us/blog/category/databases/feed/",
-  "last_success": "2026-12-01T03:36:08Z",
-  "last_attempt": "2026-12-01T03:36:08Z"
+  "last_success": "2026-12-01T14:49:16Z",
+  "last_attempt": "2026-12-01T14:49:16Z"
 }
