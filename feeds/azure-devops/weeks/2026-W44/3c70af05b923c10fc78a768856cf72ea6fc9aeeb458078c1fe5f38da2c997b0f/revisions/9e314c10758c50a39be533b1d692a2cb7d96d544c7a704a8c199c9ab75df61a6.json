@@ -1,0 +1,11 @@
+{
+  "url": "https://devblogs.microsoft.com/devops/azure-devops-server-rc-26h2-is-now-available/",
+  "title": "Azure DevOps Server RC (26H2) Is Now Available",
+  "published_at": 1793133119,
+  "summary": "Today we’re releasing the release candidate (RC) of the next Azure DevOps Server release. It brings new features previously available in our hosted version, along with security and quality improvements. You can download Azure DevOps Server RC (26H2) today. A direct upgrade to Azure DevOps Server RC is supported from any version of Team Foundation […] The post Azure DevOps Server RC (26H2) Is Now Available appeared first on Azure DevOps Blog.",
+  "content": "Today we’re releasing the release candidate (RC) of the next Azure DevOps Server release. It brings new features previously available in our hosted version, along with security and quality improvements. You can download Azure DevOps Server RC (26H2) today. A direct upgrade to Azure DevOps Server RC is supported from any version of Team Foundation Server, including Team Foundation Server 2015 and newer. Direct upgrade from this RC release to the eventual RTW will be supported. If you prefer to wait until RTW to upgrade your servers, trying out this RC on a test deployment is a great first step. Note: Extended Support for Team Foundation Server 2017 ends on January 12, 2027. After this date, Team Foundation Server 2017 will no longer receive technical support. If you’re running Team Foundation Server 2017 or an earlier version, we strongly recommend upgrading to the latest Azure DevOps Server. What’s New in Azure DevOps Server RC (26H2) Some of the new features delivered with this release include: Updated Azure Boards UI Target branches now available in pull request branch dropdown Improved pipeline run debugging New Test Run Hub You can read more details about these and all the new features in the release notes. Try the RC today and let us know what you think! Share any feedback or questions via the Developer Community and stay tuned for more updates. As always, thank you for your partnership as we continue to evolve Azure DevOps Server. The post Azure DevOps Server RC (26H2) Is Now Available appeared first on Azure DevOps Blog.",
+  "categories": [
+    "Azure DevOps Server",
+    "Releases"
+  ]
+}
