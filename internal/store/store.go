@@ -19,7 +19,7 @@ import (
 )
 
 const dirMode = 0o700
-const CompactEntryVersion = 4
+const CompactEntryVersion = 5
 
 type Store struct {
 	root string
@@ -414,7 +414,7 @@ func (s *Store) SaveEntry(entry parse.Entry, observedAt time.Time) (newEntry, ch
 		if err != nil {
 			return false, false, fmt.Errorf("read existing revision: %w", err)
 		}
-		if existing.SourceRecord() != record {
+		if !existing.Equal(record) {
 			return false, false, errors.New("revision file does not match its compact record")
 		}
 	}
@@ -886,7 +886,7 @@ func (s *Store) removeRecoveredLegacyEntry(feedID, entryKey, legacyPath string) 
 				if err != nil {
 					return false, fmt.Errorf("recovered entry revision is not present: %w", err)
 				}
-				if existing.SourceRecord() != record.SourceRecord() {
+				if !existing.Equal(record) {
 					return false, errors.New("recovered entry revision differs from weekly entry")
 				}
 			}
@@ -1137,7 +1137,7 @@ func writeCompactRevisionIfMissing(path string, record parse.Record) error {
 		if err != nil {
 			return err
 		}
-		if stored.SourceRecord() != record.SourceRecord() {
+		if !stored.Equal(record) {
 			return fmt.Errorf("compact revision %s already contains different content", path)
 		}
 		return nil
