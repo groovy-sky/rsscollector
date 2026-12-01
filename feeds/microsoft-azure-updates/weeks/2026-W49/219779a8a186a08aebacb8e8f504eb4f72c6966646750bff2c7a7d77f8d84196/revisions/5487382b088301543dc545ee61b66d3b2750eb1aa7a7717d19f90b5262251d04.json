@@ -1,0 +1,8 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=582195",
+  "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+  "published_at": 1796072627,
+  "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
+  "content": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios. Learn more.",
+  "content_from_enrichment": true
+}

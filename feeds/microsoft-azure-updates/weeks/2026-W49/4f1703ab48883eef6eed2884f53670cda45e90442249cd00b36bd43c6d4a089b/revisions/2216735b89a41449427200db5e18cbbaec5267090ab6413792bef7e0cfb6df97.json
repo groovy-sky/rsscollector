@@ -1,0 +1,8 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=582185",
+  "title": "[In preview] Public Preview: PITR Immutability",
+  "published_at": 1796077005,
+  "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
+  "content": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them. Learn more.",
+  "content_from_enrichment": true
+}
