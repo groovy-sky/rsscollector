@@ -1,0 +1,14 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=582081",
+  "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+  "published_at": 1796145980,
+  "summary": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
+  "content": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency and resilience. The work covers regional buildout, the post-buildout setup steps, and feature sign-offs so the service's features work in the region from launch. Learn more.",
+  "categories": [
+    "Azure Database for MySQL",
+    "Databases",
+    "Feature",
+    "Launched"
+  ],
+  "content_from_enrichment": true
+}

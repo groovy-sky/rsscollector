@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "f91fb55cb7a85e49beeaef4af0aa30ffbfb58a82ef5afc900c705605812d643f",
+  "entry_revision": "8ff5d912e5433d4ce04ed196768e5a6ceb263a480beddf2907693acc967d3c88",
+  "provider": "odata",
+  "source_id": "582081",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=582081",
+  "content_type": "text/plain",
+  "content": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency and resilience. The work covers regional buildout, the post-buildout setup steps, and feature sign-offs so the service's features work in the region from launch. Learn more.",
+  "retrieved_at": "2026-12-02T03:33:49Z"
+}
