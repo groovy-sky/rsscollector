@@ -155,6 +155,7 @@ func TestTopCloudFeedSelection(t *testing.T) {
 		{"microsoft-security", "https://www.microsoft.com/en-us/security/blog/feed/"},
 		{"azure-networking", "https://azure.microsoft.com/en-us/blog/category/networking/feed/"},
 		{"palo-alto-networks-blog", "https://www2.paloaltonetworks.com/blog/feed/"},
+		{"palo-alto-unit-42", "https://unit42.paloaltonetworks.com/feed/"},
 	}
 	if len(cfg.Feeds) != len(want) {
 		t.Fatalf("configured feeds = %d, want %d", len(cfg.Feeds), len(want))

@@ -139,8 +139,9 @@ The production configuration publishes these isolated archives:
 | `rss/microsoft-security` | https://www.microsoft.com/en-us/security/blog/feed/ |
 | `rss/azure-networking` | https://azure.microsoft.com/en-us/blog/category/networking/feed/ |
 | `rss/palo-alto-networks-blog` | https://www2.paloaltonetworks.com/blog/feed/ |
+| `rss/palo-alto-unit-42` | https://unit42.paloaltonetworks.com/feed/ |
 
-The 16 archives retain complete text supplied by their feeds where the
+The 17 archives retain complete text supplied by their feeds where the
 publisher provides it. The Azure Updates archive also enriches
 source-truncated descriptions from Microsoft's Release Communications JSON
 API; no arbitrary linked page is fetched.
