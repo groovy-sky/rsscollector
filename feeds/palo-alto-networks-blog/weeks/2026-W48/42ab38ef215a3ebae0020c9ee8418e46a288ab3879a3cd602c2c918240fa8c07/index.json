@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "42ab38ef215a3ebae0020c9ee8418e46a288ab3879a3cd602c2c918240fa8c07",
+  "identity_basis": "id",
+  "identity": "https://www.paloaltonetworks.com/blog/?p=375152",
+  "source_id": "https://www.paloaltonetworks.com/blog/?p=375152",
+  "url": "https://www2.paloaltonetworks.com/blog/2026/11/why-ai-makes-identity-security-urgent/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W48",
+  "current_revision": "864273175be0eb8785bc7a3abe2c295834e9860280bf25eca9222f9dc3bd1872",
+  "first_seen": "2026-12-02T18:13:18Z",
+  "last_seen": "2026-12-02T18:13:18Z"
+}

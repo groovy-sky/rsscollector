@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "66f9130bb993447cde2ece47e71838a822a068a36d783fc978b32aa0ee4e419c",
+  "identity_basis": "id",
+  "identity": "https://www.paloaltonetworks.com/blog/?p=371777",
+  "source_id": "https://www.paloaltonetworks.com/blog/?p=371777",
+  "url": "https://www2.paloaltonetworks.com/blog/2026/11/guiding-customers-through-critical-php-vulnerabilities/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W45",
+  "current_revision": "a0747224e5f349501b589fbba6b277f5f9f6b1e95f8ebdafe9037ca10a90e581",
+  "first_seen": "2026-12-02T18:13:18Z",
+  "last_seen": "2026-12-02T18:13:18Z"
+}

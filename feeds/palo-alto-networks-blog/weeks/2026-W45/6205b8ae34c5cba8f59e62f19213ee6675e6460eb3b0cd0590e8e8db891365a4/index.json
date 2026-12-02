@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "6205b8ae34c5cba8f59e62f19213ee6675e6460eb3b0cd0590e8e8db891365a4",
+  "identity_basis": "id",
+  "identity": "https://www.paloaltonetworks.com/blog/?p=371858",
+  "source_id": "https://www.paloaltonetworks.com/blog/?p=371858",
+  "url": "https://www2.paloaltonetworks.com/blog/2026/11/new-cortex-xdr-integration-with-claude-cowork-secures-desktop-ai-agents/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W45",
+  "current_revision": "c5934d45ab51bd65f0cb586616a194247c945ee53e6b4fddf23094b490c12be0",
+  "first_seen": "2026-12-02T18:13:18Z",
+  "last_seen": "2026-12-02T18:13:18Z"
+}

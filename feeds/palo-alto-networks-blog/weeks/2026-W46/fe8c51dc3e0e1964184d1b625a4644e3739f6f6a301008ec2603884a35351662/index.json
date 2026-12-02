@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "fe8c51dc3e0e1964184d1b625a4644e3739f6f6a301008ec2603884a35351662",
+  "identity_basis": "id",
+  "identity": "https://www.paloaltonetworks.com/blog/?p=373062",
+  "source_id": "https://www.paloaltonetworks.com/blog/?p=373062",
+  "url": "https://www2.paloaltonetworks.com/blog/2026/11/the-sase-trilemma-how-regulated-enterprises-are-navigating-digital-sovereignty-resilience-and-global-cyber-threat-intelligence/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W46",
+  "current_revision": "bfa47b668220623ffa0b7ec0360076827a4f6fbd17aae52187070e23ea88d514",
+  "first_seen": "2026-12-02T18:13:18Z",
+  "last_seen": "2026-12-02T18:13:18Z"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "998384fb0292c0db321cdca1427ec50b7319b14865d12f104810cedf8d8a822f",
+  "identity_basis": "id",
+  "identity": "https://www.paloaltonetworks.com/blog/?p=374026",
+  "source_id": "https://www.paloaltonetworks.com/blog/?p=374026",
+  "url": "https://www2.paloaltonetworks.com/blog/2026/11/palo-alto-networks-firewalls-integrate-with-aws-transit-gateway-context-sharing/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W47",
+  "current_revision": "a5329727ae195871c924fdff850d2c05404f39e3bfa4863f3657f92b5ef65ee1",
+  "first_seen": "2026-12-02T18:13:18Z",
+  "last_seen": "2026-12-02T18:13:18Z"
+}
