@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "1fc2f4f808d580e491dae946e62b733bc6bd7ffa73ae2d5c8ed42515c420e9f9",
+  "identity_basis": "id",
+  "identity": "https://techcommunity.microsoft.com/t5/microsoft-blog-for-postgresql/encryption-at-rest-with-customer-managed-keys-in-azure-horizondb/ba-p/4572012",
+  "source_id": "https://techcommunity.microsoft.com/t5/microsoft-blog-for-postgresql/encryption-at-rest-with-customer-managed-keys-in-azure-horizondb/ba-p/4572012",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-blog-for-postgresql/encryption-at-rest-with-customer-managed-keys-in-azure-horizondb/ba-p/4572012",
+  "canonical_week": "2026-W49",
+  "current_revision": "436748f9fa42654d3a036579b26311574220c01702e40d022cba2ef5791cfee3",
+  "first_seen": "2026-12-02T03:33:49Z",
+  "last_seen": "2026-12-02T03:33:49Z"
+}
