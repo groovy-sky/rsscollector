@@ -3,6 +3,8 @@ name: Archive RSS feeds
 on:
   schedule:
     - cron: "17 3 * * *"
+    - cron: "17 11 * * *"
+    - cron: "17 19 * * *"
   workflow_dispatch:
     inputs:
       feed:
@@ -48,8 +50,35 @@ jobs:
           ARCHIVE_FEED: ${{ inputs.feed }}
           ARCHIVE_FORCE: ${{ inputs.force }}
           ARCHIVE_DRY_RUN: ${{ inputs.dry_run }}
+          ARCHIVE_SCHEDULE: ${{ github.event.schedule }}
         run: |
-          args=(archive --config configs/microsoft-feeds.json --repository "$GITHUB_WORKSPACE")
+          config_path=configs/microsoft-feeds.json
+          batch_config=
+          if [[ -n "$ARCHIVE_SCHEDULE" ]]; then
+            case "$ARCHIVE_SCHEDULE" in
+              "17 3 * * *") batch=0 ;;
+              "17 11 * * *") batch=1 ;;
+              "17 19 * * *") batch=2 ;;
+              *)
+                echo "Unsupported archive schedule: $ARCHIVE_SCHEDULE" >&2
+                exit 1
+                ;;
+            esac
+            batch_config="$(mktemp "$GITHUB_WORKSPACE/configs/.microsoft-feeds.batch.XXXXXX.json")"
+            trap 'rm -f "$batch_config"' EXIT
+            jq --argjson batch "$batch" '
+              .feeds as $feeds
+              | .feeds = (
+                  [$feeds[] | select(.enabled == true)]
+                  | to_entries
+                  | map(select(.key % 3 == $batch) | .value)
+                )
+            ' "$config_path" > "$batch_config"
+            config_path="$batch_config"
+            echo "Scheduled batch $((batch + 1))/3: $(jq -r '.feeds | map(.id) | join(", ")' "$config_path")"
+          fi
+
+          args=(archive --config "$config_path" --repository "$GITHUB_WORKSPACE")
           if [[ -n "$ARCHIVE_FEED" ]]; then
             args+=(--feed "$ARCHIVE_FEED")
           fi

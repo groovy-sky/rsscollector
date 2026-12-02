@@ -39,8 +39,9 @@ storage to the collector. A collector run must not depend on a model.
 - `configs/microsoft-feeds.json`: enabled production feeds and enrichment
   configuration.
 - `testdata/`: compatibility captures and reports.
-- `.github/workflows/archive.yml`: daily and manually dispatched archive
-  publication. It only builds and runs the collector.
+- `.github/workflows/archive.yml`: three daily and manually dispatched archive
+  publications; each scheduled run processes one third of the enabled feeds.
+  It only builds and runs the collector.
 - `.github/workflows/ci.yml`: module tidiness, vet, and race-enabled tests.
 
 ## Runtime and archive flow

@@ -161,14 +161,16 @@ being reimplemented by the workflow. A run may be inspected without publishing
 by adding `--dry-run`; `--feed ID` selects one branch and `--force` bypasses
 the normal poll and retry schedules.
 
-`.github/workflows/archive.yml` runs this mode daily at 03:17 UTC. It builds
-the collector and publishes any changed feed branches. The archive job can
-also be started manually, optionally for one feed. A
-workflow concurrency group prevents two archive runs from writing the same
-branches concurrently. Ensure Actions has write permission for the repository
-before enabling scheduled publishing. Authentication values for private feeds must be supplied
-through Actions secrets; never place the secret itself in the configuration
-or feed branch.
+`.github/workflows/archive.yml` runs this mode three times daily at 03:17,
+11:17, and 19:17 UTC. Each scheduled run selects a deterministic third of the
+enabled feeds, so every enabled feed is collected once per day. It builds the
+collector and publishes any changed feed branches. The archive job can also be
+started manually for all feeds or, optionally, one feed. A workflow concurrency
+group prevents two archive runs from writing the same branches concurrently.
+Ensure Actions has write permission for the repository before enabling
+scheduled publishing. Authentication values for private feeds must be supplied
+through Actions secrets; never place the secret itself in the configuration or
+feed branch.
 
 Branch-per-feed publication is suitable for small to medium auditable archives.
 GitHub and Git have repository, object, and file-size limits, and every
