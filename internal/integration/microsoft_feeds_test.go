@@ -154,6 +154,7 @@ func TestTopCloudFeedSelection(t *testing.T) {
 		{"microsoft-foundry-whats-new", "https://devblogs.microsoft.com/foundry/category/whats-new/feed/"},
 		{"microsoft-security", "https://www.microsoft.com/en-us/security/blog/feed/"},
 		{"azure-networking", "https://azure.microsoft.com/en-us/blog/category/networking/feed/"},
+		{"palo-alto-networks-blog", "https://www2.paloaltonetworks.com/blog/feed/"},
 	}
 	if len(cfg.Feeds) != len(want) {
 		t.Fatalf("configured feeds = %d, want %d", len(cfg.Feeds), len(want))

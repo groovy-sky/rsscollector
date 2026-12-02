@@ -119,7 +119,7 @@ URL, so a URL change can be made without changing the branch or entry identity.
 The command rejects duplicate configured URLs and refuses to process a branch
 that contains another feed or unrelated or symlinked paths.
 
-The Microsoft configuration publishes these isolated archives:
+The production configuration publishes these isolated archives:
 
 | Branch | RSS URL |
 | --- | --- |
@@ -138,8 +138,9 @@ The Microsoft configuration publishes these isolated archives:
 | `rss/microsoft-foundry-whats-new` | https://devblogs.microsoft.com/foundry/category/whats-new/feed/ |
 | `rss/microsoft-security` | https://www.microsoft.com/en-us/security/blog/feed/ |
 | `rss/azure-networking` | https://azure.microsoft.com/en-us/blog/category/networking/feed/ |
+| `rss/palo-alto-networks-blog` | https://www2.paloaltonetworks.com/blog/feed/ |
 
-The top 15 archives retain complete text supplied by their feeds where the
+The 16 archives retain complete text supplied by their feeds where the
 publisher provides it. The Azure Updates archive also enriches
 source-truncated descriptions from Microsoft's Release Communications JSON
 API; no arbitrary linked page is fetched.
@@ -234,7 +235,7 @@ change TLS verification or the public-destination policy.
 
 ## Microsoft compatibility suite
 
-`configs/microsoft-feeds.json` contains the 15 actively archived Microsoft
+`configs/microsoft-feeds.json` contains the 16 actively archived production
 targets. Normal tests use reviewed, synthetic representative fixtures in
 `testdata/feeds/microsoft/` for feeds that have them, so CI never depends on
 the network or redistributes current article content. Newly added top-ranked

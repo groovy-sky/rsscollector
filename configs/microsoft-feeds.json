@@ -2,7 +2,7 @@
   "schema_version": 1,
   "data_dir": "./data/microsoft",
   "max_run_seconds": 1200,
-  "max_feeds_per_run": 15,
+  "max_feeds_per_run": 16,
   "http": {
     "timeout_seconds": 30,
     "max_body_bytes": 8388608,
@@ -103,6 +103,11 @@
     {
       "id": "azure-networking",
       "url": "https://azure.microsoft.com/en-us/blog/category/networking/feed/",
+      "enabled": true
+    },
+    {
+      "id": "palo-alto-networks-blog",
+      "url": "https://www2.paloaltonetworks.com/blog/feed/",
       "enabled": true
     }
   ]
