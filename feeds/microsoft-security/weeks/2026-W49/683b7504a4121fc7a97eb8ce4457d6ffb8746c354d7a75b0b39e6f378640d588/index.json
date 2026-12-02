@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "683b7504a4121fc7a97eb8ce4457d6ffb8746c354d7a75b0b39e6f378640d588",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151097",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151097",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W49",
+  "current_revision": "7327dc5bb7cdd36ff7050e9fc69b05fcff16dc8a0c6a52c57eb4905bf8b3b592",
+  "first_seen": "2026-12-02T03:33:56Z",
+  "last_seen": "2026-12-02T03:33:56Z"
+}

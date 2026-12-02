@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "bff3bdd679ae2ec9b2aa7eb261322be138929d36cc74be360d2620c5905101d6",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151089",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151089",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W49",
+  "current_revision": "33fc0e3a30057f71444611bfd0f096ed3ad2ab18703554cb402486bd5879ee2e",
+  "first_seen": "2026-12-02T03:33:56Z",
+  "last_seen": "2026-12-02T03:33:56Z"
+}
