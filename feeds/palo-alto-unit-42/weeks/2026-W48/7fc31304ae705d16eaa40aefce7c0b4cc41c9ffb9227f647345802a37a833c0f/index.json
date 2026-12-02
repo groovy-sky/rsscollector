@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "7fc31304ae705d16eaa40aefce7c0b4cc41c9ffb9227f647345802a37a833c0f",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=190007",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=190007",
+  "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
+  "canonical_week": "2026-W48",
+  "current_revision": "693d582e1c445fcb8142f4658f7957e2afa9400795517fd8d48c790886f70c57",
+  "first_seen": "2026-12-02T19:59:20Z",
+  "last_seen": "2026-12-02T19:59:20Z"
+}

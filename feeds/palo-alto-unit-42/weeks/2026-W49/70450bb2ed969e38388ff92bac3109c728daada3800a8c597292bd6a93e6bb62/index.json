@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "70450bb2ed969e38388ff92bac3109c728daada3800a8c597292bd6a93e6bb62",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=189936",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=189936",
+  "url": "https://unit42.paloaltonetworks.com/black-october/",
+  "canonical_week": "2026-W49",
+  "current_revision": "0a8cbbd5db5f3c33c08c24e482d79a00d8edbefb27ba13875c50e37f28a23caa",
+  "first_seen": "2026-12-02T19:59:20Z",
+  "last_seen": "2026-12-02T19:59:20Z"
+}

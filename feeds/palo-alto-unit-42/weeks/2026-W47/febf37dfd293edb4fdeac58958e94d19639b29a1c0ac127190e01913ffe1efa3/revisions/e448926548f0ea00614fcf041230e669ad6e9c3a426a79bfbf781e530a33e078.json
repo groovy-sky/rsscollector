@@ -1,0 +1,14 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/",
+  "title": "Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",
+  "published_at": 1794948194,
+  "summary": "The OPTIMJACK supply chain attack demonstrates how a compromised vendor script can expose websites, highlighting the need for strict segmentation. The post Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us appeared first on Unit 42.",
+  "categories": [
+    "General",
+    "Insights",
+    "JavaScript",
+    "malicious injection attack",
+    "payload",
+    "software supply-chain attack"
+  ]
+}

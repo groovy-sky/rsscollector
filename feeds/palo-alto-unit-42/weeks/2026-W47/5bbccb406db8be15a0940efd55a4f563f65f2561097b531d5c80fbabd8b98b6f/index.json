@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "5bbccb406db8be15a0940efd55a4f563f65f2561097b531d5c80fbabd8b98b6f",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=189752",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=189752",
+  "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
+  "canonical_week": "2026-W47",
+  "current_revision": "c7991540175ab8ec5baea4aaeef4539708b051c227a3a0a1cf3c09a558e5cc7d",
+  "first_seen": "2026-12-02T19:59:20Z",
+  "last_seen": "2026-12-02T19:59:20Z"
+}

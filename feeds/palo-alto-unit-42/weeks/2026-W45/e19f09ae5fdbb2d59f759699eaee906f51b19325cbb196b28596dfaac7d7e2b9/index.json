@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "e19f09ae5fdbb2d59f759699eaee906f51b19325cbb196b28596dfaac7d7e2b9",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=189038",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=189038",
+  "url": "https://unit42.paloaltonetworks.com/u42-threat-intelligence-highlights-oct-2026/",
+  "canonical_week": "2026-W45",
+  "current_revision": "63438fd1ed813b6375685e75bd7534e5b204b1a8a8e6bcab4d5faa87052f9f3e",
+  "first_seen": "2026-12-02T19:59:20Z",
+  "last_seen": "2026-12-02T19:59:20Z"
+}

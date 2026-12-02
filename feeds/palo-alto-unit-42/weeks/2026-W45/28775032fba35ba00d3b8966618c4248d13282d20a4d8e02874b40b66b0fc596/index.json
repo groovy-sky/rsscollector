@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "28775032fba35ba00d3b8966618c4248d13282d20a4d8e02874b40b66b0fc596",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=189049",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=189049",
+  "url": "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/",
+  "canonical_week": "2026-W45",
+  "current_revision": "1caf8156745bae24dc25a8e570615dca20731ef165fa2994e4b61445f4961bff",
+  "first_seen": "2026-12-02T19:59:20Z",
+  "last_seen": "2026-12-02T19:59:20Z"
+}

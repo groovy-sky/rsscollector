@@ -1,0 +1,14 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
+  "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+  "published_at": 1795561214,
+  "summary": "Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance. The post NGINX HTTP/2 Use-After-Free: CVE-2026-123633 appeared first on Unit 42.",
+  "categories": [
+    "CVE-2026-123633",
+    "NGINX",
+    "Proxy",
+    "Threat Research",
+    "Vulnerabilities",
+    "memN0ps"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "febf37dfd293edb4fdeac58958e94d19639b29a1c0ac127190e01913ffe1efa3",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=189918",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=189918",
+  "url": "https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/",
+  "canonical_week": "2026-W47",
+  "current_revision": "e448926548f0ea00614fcf041230e669ad6e9c3a426a79bfbf781e530a33e078",
+  "first_seen": "2026-12-02T19:59:20Z",
+  "last_seen": "2026-12-02T19:59:20Z"
+}

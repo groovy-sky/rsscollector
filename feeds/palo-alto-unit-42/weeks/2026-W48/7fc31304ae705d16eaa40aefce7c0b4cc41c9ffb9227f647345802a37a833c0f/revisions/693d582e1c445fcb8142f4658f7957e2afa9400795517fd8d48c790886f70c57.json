@@ -1,0 +1,16 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
+  "title": "Recent Trends and Tactics of Agentic AI Attacks",
+  "published_at": 1795532419,
+  "summary": "We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions, using standard tools while leaving distinct operational traces. The post Recent Trends and Tactics of Agentic AI Attacks appeared first on Unit 42.",
+  "categories": [
+    "AI agents",
+    "Credential Harvesting",
+    "Lateral Movement",
+    "Malware",
+    "Reconnaissance",
+    "Remote Access Trojan",
+    "Threat Research",
+    "privilege escalation"
+  ]
+}

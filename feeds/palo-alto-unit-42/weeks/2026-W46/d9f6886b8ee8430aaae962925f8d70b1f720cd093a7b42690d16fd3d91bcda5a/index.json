@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "d9f6886b8ee8430aaae962925f8d70b1f720cd093a7b42690d16fd3d91bcda5a",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=189298",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=189298",
+  "url": "https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/",
+  "canonical_week": "2026-W46",
+  "current_revision": "696a16c5bfa7b427078c7ae71a12f3eb17834a32feca6bbec39febbfc356f66a",
+  "first_seen": "2026-12-02T19:59:20Z",
+  "last_seen": "2026-12-02T19:59:20Z"
+}

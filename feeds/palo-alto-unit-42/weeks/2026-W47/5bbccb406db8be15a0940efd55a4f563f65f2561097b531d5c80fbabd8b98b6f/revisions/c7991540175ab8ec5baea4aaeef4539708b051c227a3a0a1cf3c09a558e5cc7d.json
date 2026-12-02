@@ -1,0 +1,18 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
+  "title": "QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments",
+  "published_at": 1794870055,
+  "summary": "We uncover a Southeast Asian cyberespionage campaign deploying PerfectPioneer RAT, modular KUKURAT and stealth HTTP/3 C2 communication channels. The post QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments appeared first on Unit 42.",
+  "categories": [
+    "Credential Harvesting",
+    "DLL Sideloading",
+    "Malware",
+    "TGR-STA-0049",
+    "Threat Research",
+    "XOR",
+    "backdoor",
+    "data exfiltration",
+    "phishing",
+    "shellcode"
+  ]
+}

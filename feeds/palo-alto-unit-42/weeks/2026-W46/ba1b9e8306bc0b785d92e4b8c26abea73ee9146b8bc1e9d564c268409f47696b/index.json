@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "ba1b9e8306bc0b785d92e4b8c26abea73ee9146b8bc1e9d564c268409f47696b",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=189684",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=189684",
+  "url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
+  "canonical_week": "2026-W46",
+  "current_revision": "de070610e24738c09d42a9ab58a507430365e1cbeb8f2dfcc5dd6062c115480d",
+  "first_seen": "2026-12-02T19:59:20Z",
+  "last_seen": "2026-12-02T19:59:20Z"
+}

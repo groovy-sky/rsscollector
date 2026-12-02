@@ -1,0 +1,19 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/",
+  "title": "The XG Files: Falcon C2 Flying Under The (Browser) Radar",
+  "published_at": 1794409223,
+  "summary": "We uncover Falcon C2, a browser-based threat framework targeting governments via malicious scripts, extensions, and the Antino implant. The post The XG Files: Falcon C2 Flying Under The (Browser) Radar appeared first on Unit 42.",
+  "categories": [
+    "Adobe Flash Player",
+    "DLL Sideloading",
+    "JSON",
+    "Malware",
+    "Proxy Server",
+    "Threat Research",
+    "XOR",
+    "browser extension",
+    "cryptographic",
+    "exfiltration",
+    "web server"
+  ]
+}
