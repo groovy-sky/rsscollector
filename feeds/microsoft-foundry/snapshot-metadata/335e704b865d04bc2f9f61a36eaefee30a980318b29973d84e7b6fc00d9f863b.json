@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-foundry",
+  "hash": "335e704b865d04bc2f9f61a36eaefee30a980318b29973d84e7b6fc00d9f863b",
+  "bytes": 68652,
+  "requested_url": "https://devblogs.microsoft.com/foundry/feed/",
+  "effective_url": "https://devblogs.microsoft.com/foundry/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "W/\"763ae2729ea7292129d4d29dfbe73532\"",
+  "last_modified": "Tue, 01 Dec 2026 23:25:34 GMT",
+  "retrieved_at": "2026-12-02T03:33:52Z"
+}
