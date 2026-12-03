@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "121826230d23b6a8dae2cfb769b86d080160664dafda8e98d11573cd63dfcd44",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=190855",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=190855",
+  "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+  "canonical_week": "2026-W49",
+  "current_revision": "557d03403bfc60460598bc55b1cebcc21c94f264ddbe2803aa997a023f5d5897",
+  "first_seen": "2026-12-03T11:29:24Z",
+  "last_seen": "2026-12-03T11:29:24Z"
+}
