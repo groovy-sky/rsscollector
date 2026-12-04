@@ -4,9 +4,9 @@
   "identity_basis": "id",
   "identity": "https://unit42.paloaltonetworks.com/?p=189936",
   "source_id": "https://unit42.paloaltonetworks.com/?p=189936",
-  "url": "https://unit42.paloaltonetworks.com/black-october/",
+  "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
   "canonical_week": "2026-W49",
-  "current_revision": "0a8cbbd5db5f3c33c08c24e482d79a00d8edbefb27ba13875c50e37f28a23caa",
+  "current_revision": "bafb4cb9f787f7a6654f6ab80b247aed6a069e2d839d8409ee46b81d8de5b231",
   "first_seen": "2026-12-02T19:59:20Z",
-  "last_seen": "2026-12-03T11:29:24Z"
+  "last_seen": "2026-12-04T11:22:47Z"
 }

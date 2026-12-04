@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "8bc9a2603154a366dadfd411283075c7aacde4dbdb33641cf8484c86d71a7d9a",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=190876",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=190876",
+  "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+  "canonical_week": "2026-W49",
+  "current_revision": "96f683ccce6e5535f6fa9129e6059af93d24eff20f9a37eb3879491c6970223f",
+  "first_seen": "2026-12-04T11:22:47Z",
+  "last_seen": "2026-12-04T11:22:47Z"
+}

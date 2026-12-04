@@ -1,0 +1,12 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+  "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+  "published_at": 1796338813,
+  "summary": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42.",
+  "categories": [
+    "Malware",
+    "Threat Research",
+    "cryptographic",
+    "metadata"
+  ]
+}
