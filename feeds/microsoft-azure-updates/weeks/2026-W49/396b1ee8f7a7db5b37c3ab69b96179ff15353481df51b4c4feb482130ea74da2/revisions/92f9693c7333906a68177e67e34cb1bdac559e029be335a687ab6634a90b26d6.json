@@ -1,0 +1,18 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=582683",
+  "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+  "published_at": 1796317234,
+  "summary": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
+  "content": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and maintaining the open-source OpenTelemetry Collector or a third-party collector. Azure Monitor pipeline provides a Microsoft-managed path from OTel instrumentation, to at-scale data collection, to analysis in Azure Monitor. With this preview, you can: 1) Collect OTel logs, metrics and traces at scale through Azure Monitor pipeline and send them to Azure Monitor. Logs and traces go to OTel tables in a Log Analytics workspace, and metrics go to an Azure Monitor workspace. 2) Process OTel logs on the client side before ingestion, with schematization, filtering and aggregation. 3) Keep collecting during network interruptions, with persistent storage that holds telemetry until it can be sent. Learn more: Announcement blog Azure documentation",
+  "categories": [
+    "Azure Monitor",
+    "DevOps",
+    "Feature",
+    "In preview",
+    "Management",
+    "Management and governance",
+    "Open Source",
+    "SDK and Tools"
+  ],
+  "content_from_enrichment": true
+}

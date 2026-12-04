@@ -1,0 +1,12 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=582734",
+  "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+  "published_at": 1796325692,
+  "summary": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
+  "content": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Application Gateway configurations with their security requirements. You can manage this setting through the Azure portal, Azure PowerShell, or REST API. Learn more.",
+  "categories": [
+    "Features",
+    "Launched"
+  ],
+  "content_from_enrichment": true
+}

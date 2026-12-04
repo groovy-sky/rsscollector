@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "f57e47e9cef13b436bb51e505edf361e20a11f80bb00c07689cd5d19a05ef14b",
+  "entry_revision": "925d72bc5164f11c19727175be117569e7b6868a6f754f7b722b34fdbbe08aa7",
+  "provider": "odata",
+  "source_id": "582734",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=582734",
+  "content_type": "text/plain",
+  "content": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Application Gateway configurations with their security requirements. You can manage this setting through the Azure portal, Azure PowerShell, or REST API. Learn more.",
+  "retrieved_at": "2026-12-04T11:22:43Z"
+}

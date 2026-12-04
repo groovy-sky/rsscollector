@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-azure-updates",
+  "hash": "859da65e21d3c4544b86064f836c5892d4236aab4c504e0b7b4906fa90749156",
+  "bytes": 153557,
+  "requested_url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
+  "effective_url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
+  "status": 200,
+  "content_type": "application/rss+xml",
+  "retrieved_at": "2026-12-04T11:22:43Z"
+}
