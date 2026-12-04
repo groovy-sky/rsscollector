@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "b255f10c30344e14a6ec2b2e2c9fb9d4e7a3c154f160aef49033a6c9feb9225c",
+  "identity_basis": "id",
+  "identity": "https://techcommunity.microsoft.com/t5/azure-database-support-blog/lessons-learned-564-finding-slow-queries-after-an-azure-sql/ba-p/4578771",
+  "source_id": "https://techcommunity.microsoft.com/t5/azure-database-support-blog/lessons-learned-564-finding-slow-queries-after-an-azure-sql/ba-p/4578771",
+  "url": "https://techcommunity.microsoft.com/t5/azure-database-support-blog/lessons-learned-564-finding-slow-queries-after-an-azure-sql/ba-p/4578771",
+  "canonical_week": "2026-W49",
+  "current_revision": "2840c9b8b5dce87f53d9177659770b49d438bc4ba42baa637e8c1cb3db0e3143",
+  "first_seen": "2026-12-04T03:26:25Z",
+  "last_seen": "2026-12-04T03:26:25Z"
+}

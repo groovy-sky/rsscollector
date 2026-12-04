@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "2520cb45e37599d244eb549eff3b8232898d9e35509fe9a80cf9cfae42be9ef7",
+  "identity_basis": "id",
+  "identity": "https://techcommunity.microsoft.com/t5/microsoft-blog-for-postgresql/postgresql-19-gin-vacuum-when-the-index-outgrows-the-cache/ba-p/4575283",
+  "source_id": "https://techcommunity.microsoft.com/t5/microsoft-blog-for-postgresql/postgresql-19-gin-vacuum-when-the-index-outgrows-the-cache/ba-p/4575283",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-blog-for-postgresql/postgresql-19-gin-vacuum-when-the-index-outgrows-the-cache/ba-p/4575283",
+  "canonical_week": "2026-W49",
+  "current_revision": "b0e5e12eb8feb9c02b796f4b19ba03c94ba85c78f053996bd908e04cfbb7c541",
+  "first_seen": "2026-12-04T03:26:25Z",
+  "last_seen": "2026-12-04T03:26:25Z"
+}
