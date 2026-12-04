@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "42ec78e8a4367cedf5042f9a9c19930982c124f2a72d9230028518c05c4f9c82",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151169",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151169",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W49",
+  "current_revision": "6fff70b79e7061a3f966a24ed67c3acc5a59eccdd7d77ddf05b44a7eb1958a44",
+  "first_seen": "2026-12-04T11:22:46Z",
+  "last_seen": "2026-12-04T11:22:46Z"
+}
