@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "6eec4e22489c3677d4520f76ab5113cdaf464ed766fd7d8118b74cee72258b39",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55651",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55651",
+  "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W49",
+  "current_revision": "01513f82716116381795bb5bcd401e4db784fa43726b837d42b0447734e4484c",
+  "first_seen": "2026-12-05T03:24:49Z",
+  "last_seen": "2026-12-05T03:24:49Z"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-azure-blog",
+  "hash": "e09fe67aa6db3066a584cae8899f167bd6218ede293b6aa30b25533a720d0073",
+  "bytes": 61380,
+  "requested_url": "https://azure.microsoft.com/en-us/blog/feed/",
+  "effective_url": "https://azure.microsoft.com/en-us/blog/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "\"24049fe51ffce85e763f37260216ff9e-gzip\"",
+  "last_modified": "Fri, 04 Dec 2026 16:08:46 GMT",
+  "retrieved_at": "2026-12-05T03:24:49Z"
+}
