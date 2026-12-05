@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "azure-ai-machine-learning",
+  "hash": "534e40cf27bfb36d34efffa5b80b72bfb280be5a2e52e407df48edbd5cddeba4",
+  "bytes": 53342,
+  "requested_url": "https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/",
+  "effective_url": "https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "\"eda831be567bcae03a690547ae382521-gzip\"",
+  "last_modified": "Wed, 02 Dec 2026 17:07:11 GMT",
+  "retrieved_at": "2026-12-05T11:22:37Z"
+}
