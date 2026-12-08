@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "3c4427df6c68e5e594f35de1a3c3eb19c203e803d8ae836488aaf7769889625e",
+  "entry_revision": "b6bb0a44e39b3aaee81e06948e363aea8ad39998e9a9ae9c9a4f16c82823a1f0",
+  "provider": "odata",
+  "source_id": "582502",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=582502",
+  "content_type": "text/plain",
+  "content": "Customers who meet the prerequisites can now open a support case with Databricks directly from their Azure Databricks workspace, using the Get support form. The feature is in Public Preview and is currently available in global Azure public regions only. The form fills in workspace and issue details automatically and attaches diagnostic files for the affected resources, such as clusters, job runs, and SQL warehouses. When a job, pipeline, or query fails, time spent gathering logs and explaining context delays the fix. By capturing the right details up front, Get support helps Databricks Support start troubleshooting sooner, so customers can get back to running their workloads faster. Learn more.",
+  "retrieved_at": "2026-12-08T11:22:40Z"
+}

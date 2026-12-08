@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "6bf5ad244ed0877a350d5d9502075847cb535bd7a7bdff0bb4154acda462cd87",
+  "entry_revision": "f5e1b117107fad96c3387767824344176d2bdfffb660bdce1b4cbd21484a02f4",
+  "provider": "odata",
+  "source_id": "582748",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=582748",
+  "content_type": "text/plain",
+  "content": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768. The rollout applies to Web Apps and Azure Functions apps hosted on App Service infrastructure. Azure Functions on Azure Container Apps are not included. No application or platform configuration changes or new certificates are required. Clients that do not support the hybrid group continue to use classical key exchange. Availability may vary by region and front-end during rollout. Learn more.",
+  "retrieved_at": "2026-12-08T11:22:40Z"
+}
