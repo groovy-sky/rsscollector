@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "22a7591d12f20986b877806bd132f98ab72a0431dfd0624b8f62799bc4fabe1a",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/foundry/?p=3494",
+  "source_id": "https://devblogs.microsoft.com/foundry/?p=3494",
+  "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "0c618c28258284fe65d2cf115e6abcd69bba676b169e34b09639a6a0a1ab1b54",
+  "first_seen": "2026-12-08T19:21:09Z",
+  "last_seen": "2026-12-08T19:21:09Z"
+}

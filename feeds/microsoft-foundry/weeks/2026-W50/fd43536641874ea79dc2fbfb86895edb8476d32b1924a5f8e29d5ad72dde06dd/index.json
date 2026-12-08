@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "fd43536641874ea79dc2fbfb86895edb8476d32b1924a5f8e29d5ad72dde06dd",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/foundry/?p=3509",
+  "source_id": "https://devblogs.microsoft.com/foundry/?p=3509",
+  "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "d65556caff643d3a117019748df0990b519d6eb77e38c9611b3b1065254c60e3",
+  "first_seen": "2026-12-08T19:21:09Z",
+  "last_seen": "2026-12-08T19:21:09Z"
+}
