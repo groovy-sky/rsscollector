@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-tech-community",
+  "hash": "da6ea8537fd65120c4d4c8fd533dc33090988799d80287309c47ad85c3116b62",
+  "bytes": 109206,
+  "requested_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/Community?interaction.style=blog",
+  "effective_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/Community?interaction.style=blog",
+  "status": 200,
+  "content_type": "text/xml;charset=UTF-8",
+  "content_encoding": "gzip",
+  "retrieved_at": "2026-12-09T03:30:20Z"
+}

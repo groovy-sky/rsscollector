@@ -1,0 +1,6 @@
+{
+  "url": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/update-azure-static-web-apps-managed-functions-v3-to-functions/ba-p/4580100",
+  "title": "Update Azure Static Web Apps managed Functions v3 to Functions v4",
+  "published_at": 1796689687,
+  "summary": "Azure Functions runtime v3 is a retired runtime. Azure Static Web Apps using Managed Functions APIs that still use Functions v3 should update to Functions v4. To avoid service disruption, migrate your app to the v4 runtime. Recommended action 1. Review the migration guidance to Migrate apps from Azure Functions version 3.x to version 4.x to identify the language-specific preparation and migration steps that apply to your application. 2. Confirm supported runtime and language versions in Azure Functions runtime versions, then update applicable language runtimes, extensions, packages, and dependencies. 3. Redeploy and validate your Azure Static Web App using your normal workflow, then test the managed API endpoints, triggers, and dependent application workflows. For current managed API runtime options, see Supported languages and runtimes in Azure Static Web Apps."
+}

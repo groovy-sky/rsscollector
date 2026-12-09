@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "880a2c260ffa0454be88ebf7e4188a83d4808606f527f02c1936b393cdbc0d74",
+  "identity_basis": "id",
+  "identity": "https://techcommunity.microsoft.com/t5/microsoft-blog-for-postgresql/postgres-19-rip-vacuum-full-long-live-repack-concurrently/ba-p/4575274",
+  "source_id": "https://techcommunity.microsoft.com/t5/microsoft-blog-for-postgresql/postgres-19-rip-vacuum-full-long-live-repack-concurrently/ba-p/4575274",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-blog-for-postgresql/postgres-19-rip-vacuum-full-long-live-repack-concurrently/ba-p/4575274",
+  "canonical_week": "2026-W50",
+  "current_revision": "c6047e790b3b1978c8283bd8aba13321d861c5f4e01c24686a89a25a515983a1",
+  "first_seen": "2026-12-09T03:30:20Z",
+  "last_seen": "2026-12-09T03:30:20Z"
+}
