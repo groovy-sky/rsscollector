@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "ee0aad1a40db690a4281972cda90d2e72573d3c2c026b8bfa2916a358f9e8030",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151281",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151281",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "8c636a32769e26cdef5e60489d786d0a34b0c679c1f0d13c3699c5def0e6a814",
+  "first_seen": "2026-12-09T19:21:46Z",
+  "last_seen": "2026-12-09T19:21:46Z"
+}
