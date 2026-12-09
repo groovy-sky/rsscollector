@@ -1,0 +1,11 @@
+{
+  "url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+  "title": "December patches for Azure DevOps Server",
+  "published_at": 1796778545,
+  "summary": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published servicing timelines. Upgrading to a current release may be required for certain security fixes. The most recent […] The post December patches for Azure DevOps Server appeared first on Azure DevOps Blog.",
+  "content": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published servicing timelines. Upgrading to a current release may be required for certain security fixes. The most recent release, Azure DevOps Server, is available on the download page. The following versions have been patched. For more details on these updates, see the release notes: Azure DevOps Server Patch Download Version Patch Download Release Notes Azure DevOps Server Download Patch 10 Release notes Verifying Installation To verify that the patch is installed, run the following command on the Azure DevOps Server machine using the patch installer you downloaded: \u003cpatch-installer\u003e.exe CheckInstall Replace \u003cpatch-installer\u003e with the name of the patch file you downloaded. The command output will indicate whether the patch is installed. The post December patches for Azure DevOps Server appeared first on Azure DevOps Blog.",
+  "categories": [
+    "Azure DevOps Server",
+    "Patches"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "2822ae055248bc99399efe45e065901cf4b7d3de55c8dab0ddcdf2b79ac28940",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/devops/?p=73796",
+  "source_id": "https://devblogs.microsoft.com/devops/?p=73796",
+  "url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "3c928ec41183808508edf25dcf3480715ec1fc21076579e29f9112d23a970fca",
+  "first_seen": "2026-12-09T19:21:46Z",
+  "last_seen": "2026-12-09T19:21:46Z"
+}
