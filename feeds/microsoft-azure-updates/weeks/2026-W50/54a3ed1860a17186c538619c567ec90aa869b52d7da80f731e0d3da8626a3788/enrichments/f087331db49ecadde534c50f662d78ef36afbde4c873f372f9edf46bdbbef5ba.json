@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "54a3ed1860a17186c538619c567ec90aa869b52d7da80f731e0d3da8626a3788",
+  "entry_revision": "18f06f902f5f357a2458462ab14f2be0f82bfdfb80fbf70c25678d6d95796f66",
+  "provider": "odata",
+  "source_id": "582477",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=582477",
+  "content_type": "text/plain",
+  "content": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with embeddings, run fast vector searches, and build graph-powered applications - all within PostgreSQL. Learn more.",
+  "retrieved_at": "2026-12-10T11:26:30Z"
+}

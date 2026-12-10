@@ -1,0 +1,15 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=582477",
+  "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+  "published_at": 1796840003,
+  "summary": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
+  "content": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with embeddings, run fast vector searches, and build graph-powered applications - all within PostgreSQL. Learn more.",
+  "categories": [
+    "Azure Database for PostgreSQL",
+    "Databases",
+    "Feature",
+    "Hybrid + multicloud",
+    "In preview"
+  ],
+  "content_from_enrichment": true
+}
