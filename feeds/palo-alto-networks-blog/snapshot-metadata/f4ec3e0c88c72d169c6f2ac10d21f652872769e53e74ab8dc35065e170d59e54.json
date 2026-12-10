@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "palo-alto-networks-blog",
+  "hash": "f4ec3e0c88c72d169c6f2ac10d21f652872769e53e74ab8dc35065e170d59e54",
+  "bytes": 31592,
+  "requested_url": "https://www2.paloaltonetworks.com/blog/feed/",
+  "effective_url": "https://www2.paloaltonetworks.com/blog/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "\"edc0bbb6d06cca0f40000ed9c83d99f0-gzip\"",
+  "last_modified": "Thu, 10 Dec 2026 03:21:52 GMT",
+  "retrieved_at": "2026-12-10T03:31:17Z"
+}
