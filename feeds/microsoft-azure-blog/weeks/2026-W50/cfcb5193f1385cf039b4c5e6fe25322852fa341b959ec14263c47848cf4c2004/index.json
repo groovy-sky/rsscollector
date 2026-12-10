@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "cfcb5193f1385cf039b4c5e6fe25322852fa341b959ec14263c47848cf4c2004",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55747",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55747",
+  "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "cb2eabbf3be1a7054163c27bb5cad71a5e361cc0befc1361f66207c70ccf1a4b",
+  "first_seen": "2026-12-10T03:31:15Z",
+  "last_seen": "2026-12-10T03:31:15Z"
+}
