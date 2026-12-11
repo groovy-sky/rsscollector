@@ -1,0 +1,15 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+  "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+  "published_at": 1796926049,
+  "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42.",
+  "categories": [
+    ".NET Framework",
+    "HTTP",
+    "High Profile Threats",
+    "Remote Code Execution",
+    "Vulnerabilities",
+    "Windows",
+    "web server"
+  ]
+}
