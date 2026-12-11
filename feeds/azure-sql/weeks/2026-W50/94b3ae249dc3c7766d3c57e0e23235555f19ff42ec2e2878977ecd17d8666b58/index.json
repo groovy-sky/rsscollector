@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "94b3ae249dc3c7766d3c57e0e23235555f19ff42ec2e2878977ecd17d8666b58",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=8037",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=8037",
+  "url": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "5a92f9cfe2dbbb33a6e04e1b872c1dfef9a3f5d8e7cf5da5291bc767efad9a61",
+  "first_seen": "2026-12-11T11:26:04Z",
+  "last_seen": "2026-12-11T11:26:04Z"
+}

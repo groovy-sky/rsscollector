@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "azure-sql",
+  "hash": "7d2f624eca4e9e952debc1ea08e99a57b2a0d70eef32ccaa7e9d78b16bcaf143",
+  "bytes": 61822,
+  "requested_url": "https://devblogs.microsoft.com/azure-sql/feed/",
+  "effective_url": "https://devblogs.microsoft.com/azure-sql/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "W/\"c7d3e3381def43c571b841386222b9b0\"",
+  "last_modified": "Fri, 11 Dec 2026 00:19:50 GMT",
+  "retrieved_at": "2026-12-11T11:26:04Z"
+}
