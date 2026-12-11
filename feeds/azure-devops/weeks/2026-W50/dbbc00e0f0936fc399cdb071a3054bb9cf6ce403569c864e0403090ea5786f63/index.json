@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "dbbc00e0f0936fc399cdb071a3054bb9cf6ce403569c864e0403090ea5786f63",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/devops/?p=73804",
+  "source_id": "https://devblogs.microsoft.com/devops/?p=73804",
+  "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "a2bf89d96a12cbc19342815bf62d8f6356898e46d4b62787c87d6daed6e8e2d7",
+  "first_seen": "2026-12-11T19:23:20Z",
+  "last_seen": "2026-12-11T19:23:20Z"
+}
