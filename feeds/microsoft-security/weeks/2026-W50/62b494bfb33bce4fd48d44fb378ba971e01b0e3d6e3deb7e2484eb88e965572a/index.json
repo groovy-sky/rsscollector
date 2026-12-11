@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "62b494bfb33bce4fd48d44fb378ba971e01b0e3d6e3deb7e2484eb88e965572a",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151316",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151316",
+  "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "7edac91c91975e1c078355c4a990a645679713117a1b1187c928d56153926bdd",
+  "first_seen": "2026-12-11T11:26:04Z",
+  "last_seen": "2026-12-11T11:26:04Z"
+}
