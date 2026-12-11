@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "eb23aceab4c8e612ae6b6ff579f818f2a3a7ef04fb24a2a08ae797afe2733901",
+  "identity_basis": "id",
+  "identity": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
+  "source_id": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
+  "url": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
+  "canonical_week": "2026-W50",
+  "current_revision": "6635077805f79c392e3c539c32f05dd9d6cd074c79c99a5eea8bb5012988348f",
+  "first_seen": "2026-12-11T03:31:06Z",
+  "last_seen": "2026-12-11T03:31:06Z"
+}
