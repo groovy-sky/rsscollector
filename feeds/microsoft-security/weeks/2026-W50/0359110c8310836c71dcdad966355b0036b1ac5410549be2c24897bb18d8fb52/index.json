@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "0359110c8310836c71dcdad966355b0036b1ac5410549be2c24897bb18d8fb52",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151358",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151358",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "62f69e009cc870d9eab078c739ae098cb944e5d7ff64834764ae862e0cde3be1",
+  "first_seen": "2026-12-12T11:24:00Z",
+  "last_seen": "2026-12-12T11:24:00Z"
+}

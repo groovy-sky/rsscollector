@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "c23c28d99853df5c91f3fb9ca3cba1987c69bc7937ec41979d8918b67efb81ac",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151319",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151319",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "6686a2841ed175785ac798b6d761c67ef98f270e92851f75dfbaa453b7de7937",
+  "first_seen": "2026-12-12T11:24:00Z",
+  "last_seen": "2026-12-12T11:24:00Z"
+}

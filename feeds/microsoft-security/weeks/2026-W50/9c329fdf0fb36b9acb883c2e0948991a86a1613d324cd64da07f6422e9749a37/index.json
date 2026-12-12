@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "9c329fdf0fb36b9acb883c2e0948991a86a1613d324cd64da07f6422e9749a37",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151381",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151381",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W50",
+  "current_revision": "82dd2d15d616035c37c57a3d3e63033b7acfc705fd86c5d2558c9c6c8e424940",
+  "first_seen": "2026-12-12T11:24:00Z",
+  "last_seen": "2026-12-12T11:24:00Z"
+}
