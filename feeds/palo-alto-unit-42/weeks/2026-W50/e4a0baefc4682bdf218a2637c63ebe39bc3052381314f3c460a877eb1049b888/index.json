@@ -6,7 +6,7 @@
   "source_id": "https://unit42.paloaltonetworks.com/?p=191085",
   "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
   "canonical_week": "2026-W50",
-  "current_revision": "7b463f0846bee4196faf687c5f292bcef92b779a0bd111907ae2f2e91e25da8d",
+  "current_revision": "fc47c2db0563698ef5309a8de6c7d9b3f25f4f6f5a1a15b3f3a83b80408220c5",
   "first_seen": "2026-12-10T11:26:32Z",
-  "last_seen": "2026-12-11T11:26:05Z"
+  "last_seen": "2026-12-12T11:24:01Z"
 }
