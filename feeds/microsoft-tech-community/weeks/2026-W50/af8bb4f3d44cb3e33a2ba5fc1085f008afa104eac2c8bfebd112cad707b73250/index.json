@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "af8bb4f3d44cb3e33a2ba5fc1085f008afa104eac2c8bfebd112cad707b73250",
+  "identity_basis": "id",
+  "identity": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+  "source_id": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+  "canonical_week": "2026-W50",
+  "current_revision": "999fc9e09bf3341d9b532fe00f4bf8788bbb484a220afc23ba2d14f19fe788e1",
+  "first_seen": "2026-12-13T03:31:27Z",
+  "last_seen": "2026-12-13T03:31:27Z"
+}
