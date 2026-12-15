@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "0baa1459cbf38845376179cd5675008f864b1fad169c3ea792a24404fc838e24",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151401",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151401",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W51",
+  "current_revision": "cfca3cbb8c4afcf3888eb75560d61a9617046ecb0dba21de697e5c0f1eaccd93",
+  "first_seen": "2026-12-15T11:25:55Z",
+  "last_seen": "2026-12-15T11:25:55Z"
+}
