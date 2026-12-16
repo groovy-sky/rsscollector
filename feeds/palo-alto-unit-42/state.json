@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "entry_storage_version": 5,
-  "etag": "\"62ceeefefd5ed657139fd2770b18cb33-gzip\"",
-  "last_modified": "Mon, 14 Dec 2026 23:03:46 GMT",
+  "etag": "\"e988a30d7ecafd181444a1fd00bd7361-gzip\"",
+  "last_modified": "Tue, 15 Dec 2026 15:00:08 GMT",
   "effective_url": "https://unit42.paloaltonetworks.com/feed/",
-  "last_success": "2026-12-15T11:25:55Z",
-  "last_attempt": "2026-12-15T11:25:55Z"
+  "last_success": "2026-12-16T11:22:00Z",
+  "last_attempt": "2026-12-16T11:22:00Z"
 }

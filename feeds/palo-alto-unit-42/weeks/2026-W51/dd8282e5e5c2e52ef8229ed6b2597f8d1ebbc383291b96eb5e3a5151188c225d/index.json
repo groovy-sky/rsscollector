@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "dd8282e5e5c2e52ef8229ed6b2597f8d1ebbc383291b96eb5e3a5151188c225d",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=191375",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=191375",
+  "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+  "canonical_week": "2026-W51",
+  "current_revision": "b7a0c320d2407ab9da9f032bcf98e9227ea1d0455b87a259556d25572ac0c06d",
+  "first_seen": "2026-12-16T11:22:00Z",
+  "last_seen": "2026-12-16T11:22:00Z"
+}
