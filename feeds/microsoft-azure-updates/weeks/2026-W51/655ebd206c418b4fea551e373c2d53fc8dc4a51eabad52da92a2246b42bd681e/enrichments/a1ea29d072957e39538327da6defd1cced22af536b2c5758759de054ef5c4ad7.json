@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "655ebd206c418b4fea551e373c2d53fc8dc4a51eabad52da92a2246b42bd681e",
+  "entry_revision": "a5187bf18ed04d9cb0f8c1884c4a6864c11f2a6f2205bfd20bce437181947958",
+  "provider": "odata",
+  "source_id": "583252",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=583252",
+  "content_type": "text/plain",
+  "content": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database. Learn more.",
+  "retrieved_at": "2026-12-16T11:21:59Z"
+}
