@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "entry_storage_version": 5,
-  "etag": "W/\"fce488985bda066833667507126c1be2\"",
-  "last_modified": "Fri, 11 Dec 2026 17:34:00 GMT",
+  "etag": "W/\"160cfb0966547eb5c598c79d80012f96\"",
+  "last_modified": "Tue, 15 Dec 2026 23:56:34 GMT",
   "effective_url": "https://devblogs.microsoft.com/foundry/category/whats-new/feed/",
-  "last_success": "2026-12-15T03:30:34Z",
-  "last_attempt": "2026-12-15T03:30:34Z"
+  "last_success": "2026-12-16T03:23:15Z",
+  "last_attempt": "2026-12-16T03:23:15Z"
 }
