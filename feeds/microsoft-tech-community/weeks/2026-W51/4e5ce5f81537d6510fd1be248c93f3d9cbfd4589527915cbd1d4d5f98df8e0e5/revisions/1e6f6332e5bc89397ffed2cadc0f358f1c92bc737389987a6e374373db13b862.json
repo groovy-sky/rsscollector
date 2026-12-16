@@ -1,0 +1,6 @@
+{
+  "url": "https://techcommunity.microsoft.com/t5/office-end-of-support-blog/security-recommendations-for-office-online-server-beyond-end-of/ba-p/4582477",
+  "title": "Security recommendations for Office Online Server beyond end of support",
+  "published_at": 1797367878,
+  "summary": "Office Online Server reaches end of support on December 31, 2026. After that date, Microsoft will no longer provide bug fixes or technical support for the product. Customers should begin planning their migration to Microsoft 365 or another supported solution now. For organizations that cannot complete their migration before end of support, the attached guidance provides security recommendations intended to help reduce the risks of continuing to operate Office Online Server. These recommendations are designed to be implemented together as a layered approach to reducing exposure. They do not eliminate the risks of running Office Online Server beyond end of support and are not a substitute for migrating to a supported solution. Download the attached PDF for the security recommendations. Additional customer resources Microsoft Security Update Guide Microsoft Update Catalog Office Online Server lifecycle Office Online Server retirement announcement"
+}
