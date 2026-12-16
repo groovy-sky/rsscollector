@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "955079ca4b1d882ec8f047d9c04346406242e00a208812a31a1f06e7fb7c4b4d",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/foundry/?p=3250",
+  "source_id": "https://devblogs.microsoft.com/foundry/?p=3250",
+  "url": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W51",
+  "current_revision": "455c2982798ce06945dc91f89566e458dbd154035359290388fc8d0b88f50181",
+  "first_seen": "2026-12-16T19:20:51Z",
+  "last_seen": "2026-12-16T19:20:51Z"
+}
