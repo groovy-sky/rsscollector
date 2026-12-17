@@ -1,0 +1,13 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+  "title": "The Future of OAuth Threats",
+  "published_at": 1797462045,
+  "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42.",
+  "categories": [
+    "Agentic AI",
+    "General",
+    "Insights",
+    "LLM",
+    "phishing"
+  ]
+}
