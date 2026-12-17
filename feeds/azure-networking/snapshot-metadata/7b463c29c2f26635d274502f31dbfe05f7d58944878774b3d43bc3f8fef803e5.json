@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "azure-networking",
+  "hash": "7b463c29c2f26635d274502f31dbfe05f7d58944878774b3d43bc3f8fef803e5",
+  "bytes": 54008,
+  "requested_url": "https://azure.microsoft.com/en-us/blog/category/networking/feed/",
+  "effective_url": "https://azure.microsoft.com/en-us/blog/category/networking/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "\"547625bf3325e9c249f9a4efe8d56018-gzip\"",
+  "last_modified": "Wed, 16 Dec 2026 21:06:54 GMT",
+  "retrieved_at": "2026-12-17T19:20:57Z"
+}
