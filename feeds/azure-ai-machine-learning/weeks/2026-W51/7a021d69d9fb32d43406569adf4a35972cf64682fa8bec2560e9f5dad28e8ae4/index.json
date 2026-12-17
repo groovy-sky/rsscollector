@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "7a021d69d9fb32d43406569adf4a35972cf64682fa8bec2560e9f5dad28e8ae4",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55762",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55762",
+  "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W51",
+  "current_revision": "65dcb9111fb3b175d2db39019463752cbae65fb5b45941dc8da5c693f8acee57",
+  "first_seen": "2026-12-17T11:22:02Z",
+  "last_seen": "2026-12-17T11:22:02Z"
+}
