@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "azure-databases",
+  "hash": "77207f1825947dbc24f87444aa0f1bc5e40258308ee8879d8dde6878a527c1b5",
+  "bytes": 65842,
+  "requested_url": "https://azure.microsoft.com/en-us/blog/category/databases/feed/",
+  "effective_url": "https://azure.microsoft.com/en-us/blog/category/databases/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "\"547625bf3325e9c249f9a4efe8d56018-gzip\"",
+  "last_modified": "Wed, 16 Dec 2026 21:06:54 GMT",
+  "retrieved_at": "2026-12-18T11:22:12Z"
+}
