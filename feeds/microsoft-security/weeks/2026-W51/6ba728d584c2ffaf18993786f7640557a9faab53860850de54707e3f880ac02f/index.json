@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "6ba728d584c2ffaf18993786f7640557a9faab53860850de54707e3f880ac02f",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151350",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151350",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W51",
+  "current_revision": "dbc2e24649664c257f5ff385d2a257f760c19ff1591e3adaa4fabdedfbbe81ee",
+  "first_seen": "2026-12-18T11:22:12Z",
+  "last_seen": "2026-12-18T11:22:12Z"
+}
