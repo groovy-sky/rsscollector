@@ -1,0 +1,15 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=583641",
+  "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+  "published_at": 1797536781,
+  "summary": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network security perimeter is now generally available. This capab",
+  "content": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network security perimeter is now generally available. This capability simplifies access management by allowing customers to use Azure Service Tags in network security perimeter access rules instead of managing dynamic IP allowlists. The result is easier access management, reduced operational overhead, and improved scalability for enterprise. Learn more.",
+  "categories": [
+    "Azure Private Link",
+    "Features",
+    "Launched",
+    "Networking",
+    "Security"
+  ],
+  "content_from_enrichment": true
+}

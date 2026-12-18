@@ -1,0 +1,15 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=583435",
+  "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+  "published_at": 1797531448,
+  "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
+  "content": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to your code, updates packages, namespaces, and configuration, and verifies the result, so teams can adopt stronger connection security and new database features without pausing feature work. Learn more.",
+  "categories": [
+    "Azure SQL Database",
+    "Databases",
+    "Feature",
+    "Hybrid + multicloud",
+    "Launched"
+  ],
+  "content_from_enrichment": true
+}

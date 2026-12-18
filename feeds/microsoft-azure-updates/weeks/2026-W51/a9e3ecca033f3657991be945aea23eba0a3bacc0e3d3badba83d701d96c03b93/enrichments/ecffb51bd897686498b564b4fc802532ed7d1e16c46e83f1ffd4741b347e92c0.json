@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "a9e3ecca033f3657991be945aea23eba0a3bacc0e3d3badba83d701d96c03b93",
+  "entry_revision": "983109a14f3a7eb8675f49518d85a1cd3d828ede4aca6110698c11e587b95082",
+  "provider": "odata",
+  "source_id": "583641",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=583641",
+  "content_type": "text/plain",
+  "content": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network security perimeter is now generally available. This capability simplifies access management by allowing customers to use Azure Service Tags in network security perimeter access rules instead of managing dynamic IP allowlists. The result is easier access management, reduced operational overhead, and improved scalability for enterprise. Learn more.",
+  "retrieved_at": "2026-12-18T11:22:09Z"
+}

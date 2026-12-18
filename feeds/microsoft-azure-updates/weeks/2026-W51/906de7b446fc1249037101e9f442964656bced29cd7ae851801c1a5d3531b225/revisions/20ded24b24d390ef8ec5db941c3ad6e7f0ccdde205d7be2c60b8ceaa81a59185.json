@@ -1,0 +1,15 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=571509",
+  "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+  "published_at": 1797525258,
+  "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r",
+  "content": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without repeatedly scanning or refreshing entire datasets. Built on PostgreSQL logical decoding and Citus support for distributed tables, CDC helps you create near-real-time data pipelines, synchronize operational and analytical systems, and power event-driven applications across sharded workloads. You can use this preview to evaluate CDC-compatible tools and integrations, validate distributed data-streaming scenarios, and provide feedback ahead of general availability. Learn more.",
+  "categories": [
+    "Azure Database for PostgreSQL",
+    "Databases",
+    "Feature",
+    "Hybrid + multicloud",
+    "In preview"
+  ],
+  "content_from_enrichment": true
+}

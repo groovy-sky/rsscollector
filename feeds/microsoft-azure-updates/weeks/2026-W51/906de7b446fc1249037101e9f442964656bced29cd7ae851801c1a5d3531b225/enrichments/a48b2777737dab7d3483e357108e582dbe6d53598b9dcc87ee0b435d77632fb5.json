@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "906de7b446fc1249037101e9f442964656bced29cd7ae851801c1a5d3531b225",
+  "entry_revision": "20ded24b24d390ef8ec5db941c3ad6e7f0ccdde205d7be2c60b8ceaa81a59185",
+  "provider": "odata",
+  "source_id": "571509",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=571509",
+  "content_type": "text/plain",
+  "content": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without repeatedly scanning or refreshing entire datasets. Built on PostgreSQL logical decoding and Citus support for distributed tables, CDC helps you create near-real-time data pipelines, synchronize operational and analytical systems, and power event-driven applications across sharded workloads. You can use this preview to evaluate CDC-compatible tools and integrations, validate distributed data-streaming scenarios, and provide feedback ahead of general availability. Learn more.",
+  "retrieved_at": "2026-12-18T11:22:09Z"
+}
