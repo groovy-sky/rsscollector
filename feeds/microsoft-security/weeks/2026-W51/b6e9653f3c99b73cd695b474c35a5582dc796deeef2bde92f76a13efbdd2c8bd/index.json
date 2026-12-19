@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "b6e9653f3c99b73cd695b474c35a5582dc796deeef2bde92f76a13efbdd2c8bd",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151497",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151497",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W51",
+  "current_revision": "d20ebdb6a6c4128524bfa3b96f8492fdf2f0f854c448c4410738084900c0760b",
+  "first_seen": "2026-12-19T11:21:41Z",
+  "last_seen": "2026-12-19T11:21:41Z"
+}
