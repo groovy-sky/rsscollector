@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "553124edb81dc5a223fab82cf92de443c1ba40c07e9fc0f5368d90efc8a1d2fb",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55923",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55923",
+  "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W51",
+  "current_revision": "ee019b526b9c0c76eca85580e62dabcdb6f7e81ecaee87c3308d8d529da1da0e",
+  "first_seen": "2026-12-19T11:21:41Z",
+  "last_seen": "2026-12-19T11:21:41Z"
+}
