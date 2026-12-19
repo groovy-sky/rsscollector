@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "palo-alto-unit-42",
+  "hash": "85ad587e723370944859ab32d678576ed81b7d7243e88f9f4ef737fca50f9d06",
+  "bytes": 4479,
+  "requested_url": "https://unit42.paloaltonetworks.com/feed/",
+  "effective_url": "https://unit42.paloaltonetworks.com/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "\"88c626105ea846032a01d55354f1e2c0-gzip\"",
+  "last_modified": "Fri, 18 Dec 2026 19:40:08 GMT",
+  "retrieved_at": "2026-12-19T11:21:41Z"
+}
