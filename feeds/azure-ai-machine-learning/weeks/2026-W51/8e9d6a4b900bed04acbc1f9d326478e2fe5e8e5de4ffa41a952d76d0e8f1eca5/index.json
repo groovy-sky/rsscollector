@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "8e9d6a4b900bed04acbc1f9d326478e2fe5e8e5de4ffa41a952d76d0e8f1eca5",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55735",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55735",
+  "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W51",
+  "current_revision": "c0e2beec83b577cf42d49e847782bbc0d9a29538e33fce8dcc8fcedec310ee8b",
+  "first_seen": "2026-12-19T11:21:41Z",
+  "last_seen": "2026-12-19T11:21:41Z"
+}
