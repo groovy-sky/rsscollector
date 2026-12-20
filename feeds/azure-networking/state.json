@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "entry_storage_version": 5,
-  "etag": "\"547625bf3325e9c249f9a4efe8d56018-gzip\"",
-  "last_modified": "Wed, 16 Dec 2026 21:06:54 GMT",
+  "etag": "\"821a1096151513c50844bb4f3ac7d9fa-gzip\"",
+  "last_modified": "Fri, 18 Dec 2026 21:47:07 GMT",
   "effective_url": "https://azure.microsoft.com/en-us/blog/category/networking/feed/",
-  "last_success": "2026-12-19T19:20:49Z",
-  "last_attempt": "2026-12-19T19:20:49Z"
+  "last_success": "2026-12-20T19:21:45Z",
+  "last_attempt": "2026-12-20T19:21:45Z"
 }
