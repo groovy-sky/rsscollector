@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "800be79295b87fe52773f0dbe61e8e5beead8983a159919b9f791d8d90dfabf5",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151541",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151541",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W52",
+  "current_revision": "186dbc5e0d68ce91809856b554c40318c78e02b7c14d1f32818b98ca0937ba69",
+  "first_seen": "2026-12-21T19:21:04Z",
+  "last_seen": "2026-12-21T19:21:04Z"
+}
