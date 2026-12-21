@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-fabric-updates",
+  "hash": "cfcb2d017038343a9a2bd282f574ea735ca1cf5b0d404758408ca8aee26ab3d0",
+  "bytes": 66893,
+  "requested_url": "https://blog.fabric.microsoft.com/en-US/blog/feed",
+  "effective_url": "https://community.fabric.microsoft.com/t5/s/rss/board?board.id=fbc_fabricupdatesblogs",
+  "status": 200,
+  "content_type": "text/xml;charset=UTF-8",
+  "content_encoding": "gzip",
+  "retrieved_at": "2026-12-21T19:21:03Z",
+  "redirects": [
+    "https://community.fabric.microsoft.com/oxcrx34285/rss/board?board.id=fbc_fabricupdatesblogs",
+    "https://community.fabric.microsoft.com/t5/s/rss/board?board.id=fbc_fabricupdatesblogs"
+  ]
+}
