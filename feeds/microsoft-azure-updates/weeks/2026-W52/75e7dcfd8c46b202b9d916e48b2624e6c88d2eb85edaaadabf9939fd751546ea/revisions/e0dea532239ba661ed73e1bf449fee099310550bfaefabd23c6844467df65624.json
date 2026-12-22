@@ -1,0 +1,15 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=583702",
+  "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
+  "published_at": 1797875904,
+  "summary": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database an",
+  "content": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database and SQL Server 2025. Learn more.",
+  "categories": [
+    "Azure SQL Database",
+    "Databases",
+    "Feature",
+    "Hybrid + multicloud",
+    "Launched"
+  ],
+  "content_from_enrichment": true
+}

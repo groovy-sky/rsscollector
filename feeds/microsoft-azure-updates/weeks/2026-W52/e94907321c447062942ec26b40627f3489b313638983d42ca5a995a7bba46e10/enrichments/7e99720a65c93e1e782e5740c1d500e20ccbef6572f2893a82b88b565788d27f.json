@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "e94907321c447062942ec26b40627f3489b313638983d42ca5a995a7bba46e10",
+  "entry_revision": "09b5f4e6e498953b5a1484e294818604eea997eb948c3aa2ef800b995d0c9896",
+  "provider": "odata",
+  "source_id": "583697",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=583697",
+  "content_type": "text/plain",
+  "content": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for vector search and retrieval-augmented generation on Azure SQL Database and SQL Server 2025. Learn more.",
+  "retrieved_at": "2026-12-22T11:22:32Z"
+}
