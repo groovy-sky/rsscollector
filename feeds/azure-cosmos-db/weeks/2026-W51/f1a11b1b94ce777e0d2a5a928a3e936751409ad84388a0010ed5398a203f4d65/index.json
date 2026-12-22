@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "f1a11b1b94ce777e0d2a5a928a3e936751409ad84388a0010ed5398a203f4d65",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/cosmosdb/?p=13370",
+  "source_id": "https://devblogs.microsoft.com/cosmosdb/?p=13370",
+  "url": "https://devblogs.microsoft.com/cosmosdb/announcing-database-branching-for-the-azure-cosmos-db-emulator-in-public-preview/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W51",
+  "current_revision": "16f6b467cce59a42b3655f92e0f70375231742884bd1241511107dff0119a478",
+  "first_seen": "2026-12-22T03:23:51Z",
+  "last_seen": "2026-12-22T03:23:51Z"
+}
