@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "azure-devops",
+  "hash": "a20d3e8e562596e8a7e89e57df6742102f3d2ff92f60f6843dc6746a578fa7d0",
+  "bytes": 20458,
+  "requested_url": "https://devblogs.microsoft.com/devops/feed/",
+  "effective_url": "https://devblogs.microsoft.com/devops/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "W/\"7e9715ae59b54d82b30c0d7339f6b6e7\"",
+  "last_modified": "Mon, 21 Dec 2026 20:20:13 GMT",
+  "retrieved_at": "2026-12-22T19:21:48Z"
+}
