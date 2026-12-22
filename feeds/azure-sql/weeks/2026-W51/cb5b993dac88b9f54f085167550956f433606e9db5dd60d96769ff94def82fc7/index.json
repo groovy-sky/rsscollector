@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "cb5b993dac88b9f54f085167550956f433606e9db5dd60d96769ff94def82fc7",
+  "identity_basis": "id",
+  "identity": "https://devblogs.microsoft.com/azure-sql/?p=8052",
+  "source_id": "https://devblogs.microsoft.com/azure-sql/?p=8052",
+  "url": "https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W51",
+  "current_revision": "ce103e7491199ff4029de3a3ea1d1f1725837767b661fca9c98f67821c9e8bfe",
+  "first_seen": "2026-12-22T11:22:33Z",
+  "last_seen": "2026-12-22T11:22:33Z"
+}

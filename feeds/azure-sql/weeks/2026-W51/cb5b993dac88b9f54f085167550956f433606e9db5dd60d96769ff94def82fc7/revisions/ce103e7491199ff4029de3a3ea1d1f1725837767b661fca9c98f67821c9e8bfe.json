@@ -1,0 +1,10 @@
+{
+  "url": "https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing/",
+  "title": "Hyperscale legacy pricing has ended: all provisioned databases now use current pricing",
+  "published_at": 1797533583,
+  "summary": "In November 2023, we announced lower, simplified pricing for Azure SQL Database Hyperscale. As part of that change, Hyperscale single databases with provisioned compute created before December 15, 2023 kept their legacy rates for up to three years. That period ended on December 14, 2026. As of December 15, 2026, these databases are billed on […] The post Hyperscale legacy pricing has ended: all provisioned databases now use current pricing appeared first on Azure SQL Dev Corner.",
+  "content": "In November 2023, we announced lower, simplified pricing for Azure SQL Database Hyperscale. As part of that change, Hyperscale single databases with provisioned compute created before December 15, 2023 kept their legacy rates for up to three years. That period ended on December 14, 2026. As of December 15, 2026, these databases are billed on the current Hyperscale pricing model, the same as every other Hyperscale database. What changed for these databases: Compute is billed at the current, lower Hyperscale compute rate. Storage is billed at the current Hyperscale storage rate, with no charges for I/O. There’s no separate SQL license charge, so Azure Hybrid Benefit no longer applies. The Azure portal now shows pricing and cost estimates based on the current model. What you need to do: Nothing. The switch happened automatically and only affects billing. Questions? Leave a comment below. The post Hyperscale legacy pricing has ended: all provisioned databases now use current pricing appeared first on Azure SQL Dev Corner.",
+  "categories": [
+    "Azure SQL"
+  ]
+}
