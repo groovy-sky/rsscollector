@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "48dc6862f0139f4f4e745fd27bd8e2fd612e0e1b6c49ab629d3f411408a1ed78",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=192372",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=192372",
+  "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+  "canonical_week": "2026-W52",
+  "current_revision": "eb3a073fe29809a01dd4bc7101b1b94aa0d29010a0311d9b5e8fb6e4a9f885d3",
+  "first_seen": "2026-12-22T11:22:34Z",
+  "last_seen": "2026-12-22T11:22:34Z"
+}
