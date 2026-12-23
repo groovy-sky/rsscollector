@@ -6,7 +6,10 @@
   "source_id": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
   "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
   "canonical_week": "2026-W51",
-  "current_revision": "7b1b54a9b225dba3d67b2245d97056cfe68dc6ec2fe0251989557bfba7d30d6f",
+  "week_aliases": [
+    "2026-W52"
+  ],
+  "current_revision": "57017856855f28dee41eab74851f30b0cdb4ca30fb6187a7103c8cd5e7fba27e",
   "first_seen": "2026-12-19T03:22:28Z",
-  "last_seen": "2026-12-22T03:23:51Z"
+  "last_seen": "2026-12-23T03:24:19Z"
 }
