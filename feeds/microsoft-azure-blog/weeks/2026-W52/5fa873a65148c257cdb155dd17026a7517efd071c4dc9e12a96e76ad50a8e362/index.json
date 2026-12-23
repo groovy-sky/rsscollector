@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "5fa873a65148c257cdb155dd17026a7517efd071c4dc9e12a96e76ad50a8e362",
+  "identity_basis": "id",
+  "identity": "https://azure.microsoft.com/en-us/blog/?p=55905",
+  "source_id": "https://azure.microsoft.com/en-us/blog/?p=55905",
+  "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W52",
+  "current_revision": "34c1d4a5292059b88107452003afc4ea4a2398fecdf993af49ac36598a77a303",
+  "first_seen": "2026-12-23T03:24:19Z",
+  "last_seen": "2026-12-23T03:24:19Z"
+}
