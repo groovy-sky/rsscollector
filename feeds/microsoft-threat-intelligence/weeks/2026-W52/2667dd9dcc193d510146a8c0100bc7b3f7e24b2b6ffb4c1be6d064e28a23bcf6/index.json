@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "2667dd9dcc193d510146a8c0100bc7b3f7e24b2b6ffb4c1be6d064e28a23bcf6",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151607",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151607",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W52",
+  "current_revision": "875703c20a1733b0155cf9c8777ee4f8eb017436cb76ccbd96174944e3655651",
+  "first_seen": "2026-12-23T19:20:52Z",
+  "last_seen": "2026-12-23T19:20:52Z"
+}
