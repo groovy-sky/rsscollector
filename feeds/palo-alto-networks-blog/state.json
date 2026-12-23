@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "entry_storage_version": 5,
-  "etag": "\"a1eaeb1f07a05ff8b1f68e52ee09f33f-gzip\"",
-  "last_modified": "Mon, 21 Dec 2026 22:03:13 GMT",
+  "etag": "\"66a1d5c528295f7ecfb29671a267bde3-gzip\"",
+  "last_modified": "Tue, 22 Dec 2026 20:45:51 GMT",
   "effective_url": "https://www2.paloaltonetworks.com/blog/feed/",
-  "last_success": "2026-12-22T03:23:53Z",
-  "last_attempt": "2026-12-22T03:23:53Z"
+  "last_success": "2026-12-23T03:24:20Z",
+  "last_attempt": "2026-12-23T03:24:20Z"
 }
