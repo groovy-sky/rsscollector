@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "b76c11e3d920a962e75bc35f6eebbfc7b2c72e90ea527487b19ed7066b2698ce",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151599",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151599",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W52",
+  "current_revision": "12b9d70b1e8c3014ccd3ff2ad51e69dcad70cec04e38bc0881381a18a4212329",
+  "first_seen": "2026-12-23T11:22:29Z",
+  "last_seen": "2026-12-23T11:22:29Z"
+}
