@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "f4b94d7fee40e0406ebc84cccb234b01b8d7ecbffdca90dfecda0a69a49953f2",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151623",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151623",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W52",
+  "current_revision": "fc2e8b5e8ca3dc73f983f8ed9a1ad6ced46c56da2d1a9b0f1683b0fbae4f28af",
+  "first_seen": "2026-12-24T11:22:15Z",
+  "last_seen": "2026-12-24T11:22:15Z"
+}

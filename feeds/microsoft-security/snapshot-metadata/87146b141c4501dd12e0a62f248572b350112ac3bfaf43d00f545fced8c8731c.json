@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-security",
+  "hash": "87146b141c4501dd12e0a62f248572b350112ac3bfaf43d00f545fced8c8731c",
+  "bytes": 90403,
+  "requested_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+  "effective_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "\"a1a0e7e0b8c0e86a9644b65f602081ab-gzip\"",
+  "last_modified": "Wed, 23 Dec 2026 22:22:33 GMT",
+  "retrieved_at": "2026-12-24T11:22:15Z"
+}
