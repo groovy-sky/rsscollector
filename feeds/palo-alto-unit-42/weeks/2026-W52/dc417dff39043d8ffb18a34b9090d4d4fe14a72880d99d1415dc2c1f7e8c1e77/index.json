@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "dc417dff39043d8ffb18a34b9090d4d4fe14a72880d99d1415dc2c1f7e8c1e77",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=192679",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=192679",
+  "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+  "canonical_week": "2026-W52",
+  "current_revision": "ad2bf5e471a610ba08c805df2b93ddb6a9727caed495f028d91b9f47346e17b1",
+  "first_seen": "2026-12-24T11:22:15Z",
+  "last_seen": "2026-12-24T11:22:15Z"
+}
