@@ -6,7 +6,10 @@
   "source_id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
   "canonical_week": "2026-W51",
-  "current_revision": "5c3d4934c4b3b63724298990972e80db2080c884dd73b6e2137a29955779ac79",
+  "week_aliases": [
+    "2026-W53"
+  ],
+  "current_revision": "61cca7ab1b8e3e871b824f792e39b3c1cb6c4c6e33d3d1a0c10235a8327a1370",
   "first_seen": "2026-12-17T19:20:56Z",
-  "last_seen": "2026-12-27T19:20:38Z"
+  "last_seen": "2026-12-28T19:21:00Z"
 }
