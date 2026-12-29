@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "5dd337fa0949bf2f4a1e0b9f75525eac58520ee7d1cb7c887f0d75f047134a40",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=192526",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=192526",
+  "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+  "canonical_week": "2026-W53",
+  "current_revision": "6878d39fa37b1c22690d8d5a66ca981b934ecaddedfff4c348804333eb2ba6c5",
+  "first_seen": "2026-12-29T11:22:49Z",
+  "last_seen": "2026-12-29T11:22:49Z"
+}
