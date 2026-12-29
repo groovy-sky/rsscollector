@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feed_id": "microsoft-threat-intelligence",
+  "hash": "88f38e9c0884036c6b5e6cc8a4003453154454b9467166d657b1427b048733da",
+  "bytes": 133537,
+  "requested_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
+  "effective_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": "gzip",
+  "etag": "\"efac9c6de0db9b81eb344f4ff1aa0c0e-gzip\"",
+  "last_modified": "Mon, 28 Dec 2026 19:36:55 GMT",
+  "retrieved_at": "2026-12-29T19:21:18Z"
+}
