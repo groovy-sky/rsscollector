@@ -1,0 +1,15 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=583246",
+  "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+  "published_at": 1798477142,
+  "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine",
+  "content": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readiness, understand compatibility issues and migration issues, provision the target Azure SQL Database, and migrate your database through a guided workflow. By bringing assessment, target configuration, and migration into the tool DBAs already use, the experience simplifies the journey to Hyperscale and reduces the need to navigate multiple tools and disconnected workflows. Learn more.",
+  "categories": [
+    "Azure SQL Database",
+    "Databases",
+    "Feature",
+    "Hybrid + multicloud",
+    "In preview"
+  ],
+  "content_from_enrichment": true
+}

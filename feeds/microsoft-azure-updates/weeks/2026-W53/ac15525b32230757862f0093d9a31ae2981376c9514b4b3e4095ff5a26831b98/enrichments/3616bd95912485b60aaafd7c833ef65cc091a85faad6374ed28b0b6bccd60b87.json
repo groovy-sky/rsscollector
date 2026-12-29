@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "ac15525b32230757862f0093d9a31ae2981376c9514b4b3e4095ff5a26831b98",
+  "entry_revision": "0f179f6fbb7dd042b8bdc518260d69301705c6600d0538cb67d2d44bdfe4a6a4",
+  "provider": "odata",
+  "source_id": "583246",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=583246",
+  "content_type": "text/plain",
+  "content": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readiness, understand compatibility issues and migration issues, provision the target Azure SQL Database, and migrate your database through a guided workflow. By bringing assessment, target configuration, and migration into the tool DBAs already use, the experience simplifies the journey to Hyperscale and reduces the need to navigate multiple tools and disconnected workflows. Learn more.",
+  "retrieved_at": "2026-12-29T11:22:47Z"
+}

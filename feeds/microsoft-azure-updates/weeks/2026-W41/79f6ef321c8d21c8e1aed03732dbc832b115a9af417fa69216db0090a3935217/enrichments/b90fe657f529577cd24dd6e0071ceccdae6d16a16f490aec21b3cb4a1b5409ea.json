@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "79f6ef321c8d21c8e1aed03732dbc832b115a9af417fa69216db0090a3935217",
+  "entry_revision": "e7e896919f127e06c409bf3d1cfdc4c00d2c8f0195b922220ad3da6cb0316624",
+  "provider": "odata",
+  "source_id": "573861",
+  "source_url": "https://www.microsoft.com/releasecommunications/api/v2/azure",
+  "article_url": "https://azure.microsoft.com/updates?id=573861",
+  "content_type": "text/plain",
+  "content": "Pv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use for IPv4. Managed rule sets and custom rules with IPv6 address and range matching apply to IPv6 traffic, and WAF logs and monitoring include it. When a WAF policy is associated with a dual-stack Application Gateway, the same policy protects both IPv4 and IPv6 traffic. Geo-based custom rules for IPv6 traffic are available after you register the AllowAppGwWafIpv6Geo feature in your subscription. Learn more.",
+  "retrieved_at": "2026-12-29T11:22:47Z"
+}
