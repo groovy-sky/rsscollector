@@ -1,0 +1,17 @@
+{
+  "url": "https://azure.microsoft.com/updates?id=573861",
+  "title": "[Launched] Generally Available: IPv6 support for Application Gateway WAF",
+  "published_at": 1791222101,
+  "summary": "IPv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use",
+  "content": "IPv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use for IPv4. Managed rule sets and custom rules with IPv6 address and range matching apply to IPv6 traffic, and WAF logs and monitoring include it. When a WAF policy is associated with a dual-stack Application Gateway, the same policy protects both IPv4 and IPv6 traffic. Geo-based custom rules for IPv6 traffic are available after you register the AllowAppGwWafIpv6Geo feature in your subscription. Learn more.",
+  "categories": [
+    "Application Gateway",
+    "Features",
+    "Launched",
+    "Networking",
+    "Security",
+    "Security",
+    "Web Application Firewall"
+  ],
+  "content_from_enrichment": true
+}
