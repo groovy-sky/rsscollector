@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "entry_storage_version": 5,
-  "etag": "\"efac9c6de0db9b81eb344f4ff1aa0c0e-gzip\"",
-  "last_modified": "Mon, 28 Dec 2026 19:36:55 GMT",
+  "etag": "\"f5932d21ab557d0cd5a243244716be8e-gzip\"",
+  "last_modified": "Wed, 30 Dec 2026 23:08:53 GMT",
   "effective_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-  "last_success": "2026-12-30T19:21:14Z",
-  "last_attempt": "2026-12-30T19:21:14Z"
+  "last_success": "2026-12-31T19:21:02Z",
+  "last_attempt": "2026-12-31T19:21:02Z"
 }
