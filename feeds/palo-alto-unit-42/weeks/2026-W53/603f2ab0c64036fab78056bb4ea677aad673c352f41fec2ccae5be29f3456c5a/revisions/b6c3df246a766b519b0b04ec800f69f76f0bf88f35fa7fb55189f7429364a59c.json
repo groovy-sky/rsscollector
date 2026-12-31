@@ -1,0 +1,13 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+  "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+  "published_at": 1798664443,
+  "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42.",
+  "categories": [
+    "Agentic AI",
+    "Agentic Offensive Framework",
+    "Insights",
+    "LLM",
+    "Opinions"
+  ]
+}
