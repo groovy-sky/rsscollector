@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entry_key": "6b7ecefbef6401eb9507feddbf0391c14556495f03423d4d4bfb0c33061664ab",
+  "identity_basis": "id",
+  "identity": "https://www.microsoft.com/en-us/security/blog/?p=151681",
+  "source_id": "https://www.microsoft.com/en-us/security/blog/?p=151681",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+  "has_feed_content": true,
+  "canonical_week": "2026-W53",
+  "current_revision": "d3bec7aa1c1d555ace340bb496958af588934e91e6e49b469329e8cfc8d6035a",
+  "first_seen": "2027-01-01T11:22:23Z",
+  "last_seen": "2027-01-01T11:22:23Z"
+}
