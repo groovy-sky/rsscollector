@@ -1,0 +1,19 @@
+{
+  "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+  "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+  "published_at": 1798729231,
+  "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42.",
+  "categories": [
+    "Aeternum",
+    "ClickFix",
+    "JSON",
+    "Malware",
+    "Threat Research",
+    "Web3",
+    "XOR",
+    "botnet",
+    "domain",
+    "etherhiding",
+    "payload"
+  ]
+}

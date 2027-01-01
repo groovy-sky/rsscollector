@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "entry_key": "2845f0f15ae58979c349ae4af3f335282bbf21768817eeb3d120a6d96590a38c",
+  "identity_basis": "id",
+  "identity": "https://unit42.paloaltonetworks.com/?p=194001",
+  "source_id": "https://unit42.paloaltonetworks.com/?p=194001",
+  "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+  "canonical_week": "2026-W53",
+  "current_revision": "f2b33ffe7771d29e46c03b944c5421a3b3f2039c678cbf77b7235f5e4851e0d5",
+  "first_seen": "2027-01-01T11:22:23Z",
+  "last_seen": "2027-01-01T11:22:23Z"
+}
